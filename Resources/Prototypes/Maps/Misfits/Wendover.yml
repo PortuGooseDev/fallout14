@@ -161,6 +161,9 @@
           EightiesOilers:    [ 4, 4 ] # specialist tier
           EightiesRoadRash:  [ 4, 4 ] # recruit tier
           GreatKhan: [ 5, 5 ] # #Misfits Change - five Great Khan slots.
+          NewCanaanitePriest: [ 1, 1 ] # #Misfits NewCanaanFaction
+          NewCanaaniteCitizen: [ 4, 4 ] # #Misfits NewCanaanFaction
+          NewCanaaniteConvert: [ 2, 2 ] # #Misfits NewCanaanFaction
           FollowerVolunteer: [ 2, 2 ] # #Misfits Change - Followers job replaced by ranked hierarchy
           FollowerGuard: [ 2, 2 ]      # #Misfits Add - FOTA compound guards
           FollowerDoctor: [ 2, 2 ]   # #Misfits Add - Doctor rank slot
