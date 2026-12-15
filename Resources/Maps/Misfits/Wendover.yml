@@ -5,7 +5,7 @@ meta:
   forkId: ""
   forkVersion: ""
   time: 12/07/2026 20:09:09
-  entityCount: 298681
+  entityCount: 298682
 maps:
 - 1
 grids:
@@ -1411836,6 +1411836,13 @@ entities:
     - type: Transform
       parent: 1
       pos: -153.5,95.5
+- proto: MisfitsSpawnPointEightiesPitChief
+  entities:
+  - uid: 298688
+    components:
+    - type: Transform
+      parent: 1
+      pos: -174.5,100.5
 - proto: MisfitsSpawnPointEightiesPistons
   entities:
   - uid: 202105

@@ -1310,7 +1310,7 @@
     recipes:
     - N14BPTribeArmorRadArmor
     - N14BPTribeArmorInsectArmor
-    - N14BPTribeArmorHelmetEdlerSkullhelm
+    #- N14BPTribeArmorHelmetEdlerSkullhelm
     - N14BPClothingOuterWayfarerHeavyArmor
     #- N14BPTribeClothingHeadHatCombatHelmetMK2
     - N14BPWillowsArmoredSaddle
