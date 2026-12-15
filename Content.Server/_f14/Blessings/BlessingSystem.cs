@@ -1,5 +1,3 @@
-// SPDX-License-Identifier: AGPL-3.0-or-later
-
 using Content.Server.Chat.Systems;
 using Content.Shared._f14.Blessings;
 using Content.Shared._Misfits.Special;
@@ -78,8 +76,7 @@ public sealed class BlessingSystem : EntitySystem
             return;
         }
 
-        if (!_proto.TryIndex(book.Comp.Blessing, out var blessing))
-            return;
+        var blessing = _proto.Index(book.Comp.Blessing);
 
         if (caster.Known.Contains(blessing.ID))
         {
@@ -93,12 +90,10 @@ public sealed class BlessingSystem : EntitySystem
             return;
         }
 
-        var action = _actions.AddAction(user, blessing.Action);
-        if (action == null)
+        if (_actions.AddAction(user, blessing.Action) == null)
             return;
 
         caster.Known.Add(blessing.ID);
-        caster.Actions[blessing.ID] = action.Value;
 
         _popup.PopupEntity(Loc.GetString("blessing-book-learned", ("blessing", Loc.GetString(blessing.Name))), user, user, PopupType.Large);
         QueueDel(book);
@@ -110,8 +105,10 @@ public sealed class BlessingSystem : EntitySystem
 
     private void OnAreaAction(Entity<BlessingCasterComponent> ent, ref BlessingActionEvent args)
     {
-        if (args.Handled || !_proto.TryIndex(args.Blessing, out var blessing))
+        if (args.Handled)
             return;
+
+        var blessing = _proto.Index(args.Blessing);
 
         if (!StartPrayer(ent, blessing, args.Action.Owner, null))
             return;
@@ -122,8 +119,10 @@ public sealed class BlessingSystem : EntitySystem
 
     private void OnTargetAction(Entity<BlessingCasterComponent> ent, ref BlessingTargetActionEvent args)
     {
-        if (args.Handled || !_proto.TryIndex(args.Blessing, out var blessing))
+        if (args.Handled)
             return;
+
+        var blessing = _proto.Index(args.Blessing);
 
         var target = args.Target;
         if (target == ent.Owner || !CanReceive(target))
@@ -168,8 +167,7 @@ public sealed class BlessingSystem : EntitySystem
 
         args.Handled = true;
 
-        if (!_proto.TryIndex<BlessingPrototype>(args.Blessing, out var blessing))
-            return;
+        var blessing = _proto.Index<BlessingPrototype>(args.Blessing);
 
         var priest = ent.Owner;
 
@@ -290,8 +288,7 @@ public sealed class BlessingSystem : EntitySystem
         if (ent.Comp.AppliedThresholdBonus > FixedPoint2.Zero && TryComp<MobThresholdsComponent>(ent, out var thresholds))
             ShiftThresholds(ent, thresholds, -ent.Comp.AppliedThresholdBonus);
 
-        if (_proto.TryIndex(ent.Comp.Blessing, out var blessing))
-            _alerts.ClearAlert(ent, blessing.Alert);
+        _alerts.ClearAlert(ent, _proto.Index(ent.Comp.Blessing).Alert);
     }
 
     public override void Update(float frameTime)
@@ -313,7 +310,8 @@ public sealed class BlessingSystem : EntitySystem
 
             active.NextHeal += HealInterval;
 
-            if (!_proto.TryIndex(active.Blessing, out var blessing) || blessing.HealPerSecond.Count == 0)
+            var blessing = _proto.Index(active.Blessing);
+            if (blessing.HealPerSecond.Count == 0)
                 continue;
 
             var heal = new DamageSpecifier();

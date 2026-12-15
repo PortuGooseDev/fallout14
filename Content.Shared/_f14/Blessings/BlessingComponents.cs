@@ -1,5 +1,3 @@
-// SPDX-License-Identifier: AGPL-3.0-or-later
-
 using Content.Shared.FixedPoint;
 using Robust.Shared.Prototypes;
 
@@ -17,9 +15,6 @@ public sealed partial class BlessingCasterComponent : Component
 
     [DataField]
     public List<ProtoId<BlessingPrototype>> Known = new();
-
-    [ViewVariables]
-    public Dictionary<ProtoId<BlessingPrototype>, EntityUid> Actions = new();
 }
 
 /// <summary>A book that teaches one blessing when read in hand.</summary>

@@ -11,9 +11,6 @@
     Leather: 100
     Paper: 30000
     Thread: 100
-
-- type: latheItemIngredients
-  id: MisfitsBPNewCanaanBible
   items:
     Pen: 1
 
@@ -172,9 +169,6 @@
     Leather: 100
     Paper: 10000
     Thread: 100
-
-- type: latheItemIngredients
-  id: MisfitsBPNewCanaanBookSuffering
   items:
     ClothingNeckCrucifixGold: 1
     N14HealingPowder: 1
@@ -194,9 +188,6 @@
     Leather: 100
     Paper: 10000
     Thread: 100
-
-- type: latheItemIngredients
-  id: MisfitsBPNewCanaanBookPurification
   items:
     ClothingNeckCrucifixGold: 1
     N14FloraProduceWildXander: 2
@@ -215,9 +206,6 @@
     Leather: 100
     Paper: 10000
     Thread: 100
-
-- type: latheItemIngredients
-  id: MisfitsBPNewCanaanBookSolomon
   items:
     ClothingNeckCrucifixGold: 1
     N14FloraProduceWildPinyonNuts: 4
@@ -237,9 +225,6 @@
     Paper: 10000
     Thread: 100
     Silver: 100
-
-- type: latheItemIngredients
-  id: MisfitsBPNewCanaanBookWatchman
   items:
     ClothingNeckCrucifixGold: 1
     N14FloraProduceWildCarrot: 4
