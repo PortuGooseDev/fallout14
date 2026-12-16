@@ -5,6 +5,9 @@
   description: A rooty tooty point and shooty.
   abstract: true
   components:
+  - type: Tag
+    tags:
+    - Gun
   - type: Sprite
     layers:
       - state: base
@@ -130,6 +133,7 @@
   - type: Tag
     tags:
     - Sidearm
+    - Gun
   - type: Sprite
     sprite: _Nuclear14/Objects/Weapons/Guns/Pistols/9mm.rsi
     layers:
@@ -170,6 +174,7 @@
   - type: Tag
     tags:
     - Sidearm
+    - Gun
   - type: Sprite
     sprite: _Nuclear14/Objects/Weapons/Guns/Pistols/10mm.rsi
     layers:
@@ -209,6 +214,7 @@
   components:
   - type: Tag
     tags:
+    - Gun
     - MisfitsPistol45
   - type: Sprite
     sprite: _Nuclear14/Objects/Weapons/Guns/Pistols/colt.rsi
@@ -257,6 +263,7 @@
   - type: Tag
     tags:
     - Sidearm
+    - Gun
   - type: Sprite
     sprite: _Nuclear14/Objects/Weapons/Guns/Pistols/12mm.rsi
     layers:
@@ -304,6 +311,7 @@
   - type: Tag
     tags:
     - Sidearm
+    - Gun
   - type: Sprite
     sprite: _Nuclear14/Objects/Weapons/Guns/Pistols/10mmPIPEpistol.rsi
     layers:
@@ -371,6 +379,7 @@
   - type: Tag
     tags:
     - Sidearm
+    - Gun
   - type: Sprite
     sprite: _Nuclear14/Objects/Weapons/Guns/Pistols/chinesepistol.rsi
     layers:
@@ -479,6 +488,7 @@
   - type: Tag
     tags:
     - Sidearm
+    - Gun
   - type: Sprite
     sprite: _Nuclear14/Objects/Weapons/Guns/Pistols/webleypistol.rsi
     layers:
@@ -603,6 +613,7 @@
   - type: Tag
     tags:
     - Sidearm
+    - Gun
     - MisfitsPistol45
   - type: Sprite
     sprite: _Nuclear14/Objects/Weapons/Guns/Pistols/m1911.rsi
@@ -683,6 +694,7 @@
   - type: Tag
     tags:
     - Sidearm
+    - Gun
   - type: Sprite
     sprite: _Nuclear14/Objects/Weapons/Guns/Pistols/maria.rsi
     layers:
@@ -736,6 +748,7 @@
   - type: Tag
     tags:
     - Sidearm
+    - Gun
   - type: Sprite
     sprite: _Nuclear14/Objects/Weapons/Guns/Pistols/thatgun.rsi
     layers:
