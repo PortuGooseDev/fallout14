@@ -5,7 +5,7 @@ meta:
   forkId: ""
   forkVersion: ""
   time: 12/07/2026 20:09:09
-  entityCount: 298682
+  entityCount: 298836
 maps:
 - 1
 grids:
@@ -673714,6 +673714,370 @@ entities:
     - type: ContainedSolution
       containerName: food
       container: 99873
+  - uid: 298693
+    components:
+    - type: MetaData
+      name: solution - food
+    - type: Transform
+      parent: 298692
+    - type: Solution
+      solution:
+        name: food
+        maxVol: 20
+        reagents:
+        - ReagentId: HealingPowder
+          Quantity: 20
+    - type: ContainedSolution
+      containerName: food
+      container: 96085
+  - uid: 298697
+    components:
+    - type: MetaData
+      name: solution - food
+    - type: Transform
+      parent: 298696
+    - type: Solution
+      solution:
+        name: food
+        maxVol: 20
+        reagents:
+        - ReagentId: HealingPowder
+          Quantity: 20
+    - type: ContainedSolution
+      containerName: food
+      container: 96093
+  - uid: 298704
+    components:
+    - type: MetaData
+      name: solution - food
+    - type: Transform
+      parent: 298701
+    - type: Solution
+      solution:
+        name: food
+        maxVol: 10
+        reagents:
+        - ReagentId: Fiber
+          Quantity: 10
+    - type: ContainedSolution
+      containerName: food
+      container: 96095
+  - uid: 298712
+    components:
+    - type: MetaData
+      name: solution - food
+    - type: Transform
+      parent: 298709
+    - type: Solution
+      solution:
+        name: food
+        maxVol: 10
+        reagents:
+        - ReagentId: Fiber
+          Quantity: 10
+    - type: ContainedSolution
+      containerName: food
+      container: 96105
+  - uid: 298716
+    components:
+    - type: MetaData
+      name: solution - food
+    - type: Transform
+      parent: 298715
+    - type: Solution
+      solution:
+        name: food
+        maxVol: 20
+        reagents:
+        - ReagentId: HealingPowder
+          Quantity: 20
+    - type: ContainedSolution
+      containerName: food
+      container: 96113
+  - uid: 298772
+    components:
+    - type: MetaData
+      name: solution - food
+    - type: Transform
+      parent: 298771
+    - type: Solution
+      solution:
+        name: food
+        maxVol: 10
+        reagents:
+        - ReagentId: Fiber
+          Quantity: 10
+    - type: ContainedSolution
+      containerName: food
+      container: 3490
+  - uid: 298774
+    components:
+    - type: MetaData
+      name: solution - food
+    - type: Transform
+      parent: 298773
+    - type: Solution
+      solution:
+        name: food
+        maxVol: 10
+        reagents:
+        - ReagentId: Fiber
+          Quantity: 10
+    - type: ContainedSolution
+      containerName: food
+      container: 3532
+  - uid: 298776
+    components:
+    - type: MetaData
+      name: solution - food
+    - type: Transform
+      parent: 298775
+    - type: Solution
+      solution:
+        name: food
+        maxVol: 10
+        reagents:
+        - ReagentId: Fiber
+          Quantity: 10
+    - type: ContainedSolution
+      containerName: food
+      container: 3512
+  - uid: 298810
+    components:
+    - type: MetaData
+      name: solution - food
+    - type: Transform
+      parent: 298809
+    - type: Solution
+      solution:
+        name: food
+        maxVol: 30
+        reagents:
+        - ReagentId: Fiber
+          Quantity: 30
+    - type: ContainedSolution
+      containerName: food
+      container: 3539
+  - uid: 298812
+    components:
+    - type: MetaData
+      name: solution - food
+    - type: Transform
+      parent: 298811
+    - type: Solution
+      solution:
+        name: food
+        maxVol: 30
+        reagents:
+        - ReagentId: Fiber
+          Quantity: 30
+    - type: ContainedSolution
+      containerName: food
+      container: 3547
+  - uid: 298814
+    components:
+    - type: MetaData
+      name: solution - food
+    - type: Transform
+      parent: 298813
+    - type: Solution
+      solution:
+        name: food
+        maxVol: 30
+        reagents:
+        - ReagentId: Fiber
+          Quantity: 30
+    - type: ContainedSolution
+      containerName: food
+      container: 3537
+  - uid: 298816
+    components:
+    - type: MetaData
+      name: solution - food
+    - type: Transform
+      parent: 298815
+    - type: Solution
+      solution:
+        name: food
+        maxVol: 30
+        reagents:
+        - ReagentId: Fiber
+          Quantity: 30
+    - type: ContainedSolution
+      containerName: food
+      container: 3535
+  - uid: 298818
+    components:
+    - type: MetaData
+      name: solution - food
+    - type: Transform
+      parent: 298817
+    - type: Solution
+      solution:
+        name: food
+        maxVol: 30
+        reagents:
+        - ReagentId: Fiber
+          Quantity: 30
+    - type: ContainedSolution
+      containerName: food
+      container: 3541
+  - uid: 298820
+    components:
+    - type: MetaData
+      name: solution - food
+    - type: Transform
+      parent: 298819
+    - type: Solution
+      solution:
+        name: food
+        maxVol: 30
+        reagents:
+        - ReagentId: Fiber
+          Quantity: 30
+    - type: ContainedSolution
+      containerName: food
+      container: 3543
+  - uid: 298822
+    components:
+    - type: MetaData
+      name: solution - food
+    - type: Transform
+      parent: 298821
+    - type: Solution
+      solution:
+        name: food
+        maxVol: 30
+        reagents:
+        - ReagentId: Fiber
+          Quantity: 30
+    - type: ContainedSolution
+      containerName: food
+      container: 3549
+  - uid: 298824
+    components:
+    - type: MetaData
+      name: solution - food
+    - type: Transform
+      parent: 298823
+    - type: Solution
+      solution:
+        name: food
+        maxVol: 30
+        reagents:
+        - ReagentId: Fiber
+          Quantity: 30
+    - type: ContainedSolution
+      containerName: food
+      container: 3545
+  - uid: 298830
+    components:
+    - type: MetaData
+      name: solution - drink
+    - type: Transform
+      parent: 298829
+    - type: Solution
+      solution:
+        name: drink
+        maxVol: 30
+        reagents:
+        - ReagentId: Water
+          Quantity: 30
+    - type: ContainedSolution
+      containerName: drink
+      container: 96133
+  - uid: 298832
+    components:
+    - type: MetaData
+      name: solution - drink
+    - type: Transform
+      parent: 298831
+    - type: Solution
+      solution:
+        name: drink
+        maxVol: 30
+        reagents:
+        - ReagentId: Water
+          Quantity: 30
+    - type: ContainedSolution
+      containerName: drink
+      container: 96131
+  - uid: 298834
+    components:
+    - type: MetaData
+      name: solution - drink
+    - type: Transform
+      parent: 298833
+    - type: Solution
+      solution:
+        name: drink
+        maxVol: 30
+        reagents: []
+    - type: ContainedSolution
+      containerName: drink
+      container: 96135
+  - uid: 298836
+    components:
+    - type: MetaData
+      name: solution - drink
+    - type: Transform
+      parent: 298835
+    - type: Solution
+      solution:
+        name: drink
+        maxVol: 30
+        reagents:
+        - ReagentId: Water
+          Quantity: 30
+    - type: ContainedSolution
+      containerName: drink
+      container: 96140
+  - uid: 298838
+    components:
+    - type: MetaData
+      name: solution - drink
+    - type: Transform
+      parent: 298837
+    - type: Solution
+      solution:
+        name: drink
+        maxVol: 50
+        reagents:
+        - ReagentId: Water
+          Quantity: 50
+    - type: ContainedSolution
+      containerName: drink
+      container: 96138
+  - uid: 298840
+    components:
+    - type: MetaData
+      name: solution - drink
+    - type: Transform
+      parent: 298839
+    - type: Solution
+      solution:
+        name: drink
+        maxVol: 30
+        reagents:
+        - ReagentId: Water
+          Quantity: 30
+    - type: ContainedSolution
+      containerName: drink
+      container: 96143
+  - uid: 298842
+    components:
+    - type: MetaData
+      name: solution - drink
+    - type: Transform
+      parent: 298841
+    - type: Solution
+      solution:
+        name: drink
+        maxVol: 30
+        reagents: []
+    - type: ContainedSolution
+      containerName: drink
+      container: 96145
 - proto: 40mmGrenadeFire
   entities:
   - uid: 216
@@ -674045,6 +674409,20 @@ entities:
     - type: InstantAction
       entIcon: 211
       container: 211
+  - uid: 298703
+    components:
+    - type: Transform
+      parent: 298701
+    - type: InstantAction
+      entIcon: 96095
+      container: 96095
+  - uid: 298711
+    components:
+    - type: Transform
+      parent: 298709
+    - type: InstantAction
+      entIcon: 96105
+      container: 96105
 - proto: AdvancedCapacitorStockPart
   entities:
   - uid: 357
@@ -684569,6 +684947,30 @@ entities:
     - type: Transform
       parent: 1
       pos: 229.5,-56.5
+    - type: Storage
+      storedItems:
+        298828:
+          position: 1,2
+          _rotation: South
+        298825:
+          position: 0,2
+          _rotation: South
+        298827:
+          position: 0,3
+          _rotation: South
+        298826:
+          position: 1,3
+          _rotation: South
+    - type: ContainerContainer
+      containers:
+        storagebase: !type:Container
+          ents:
+          - 298825
+          - 298827
+          - 298828
+          - 298826
+          showEnts: False
+          occludes: True
   - uid: 297439
     components:
     - type: Transform
@@ -684864,6 +685266,182 @@ entities:
     - type: Physics
       linearDamping: 0
       angularDamping: 0
+  - uid: 298777
+    components:
+    - type: Transform
+      parent: 297440
+    - type: Storage
+      storedItems:
+        298792:
+          position: 0,0
+          _rotation: South
+        298791:
+          position: 1,0
+          _rotation: South
+        298790:
+          position: 2,0
+          _rotation: South
+        298789:
+          position: 3,0
+          _rotation: South
+        298788:
+          position: 4,0
+          _rotation: South
+        298787:
+          position: 5,0
+          _rotation: South
+        298780:
+          position: 6,0
+          _rotation: South
+        298779:
+          position: 7,0
+          _rotation: South
+        298778:
+          position: 8,0
+          _rotation: South
+        298786:
+          position: 9,0
+          _rotation: South
+        298785:
+          position: 0,2
+          _rotation: East
+        298784:
+          position: 2,2
+          _rotation: East
+        298783:
+          position: 4,2
+          _rotation: East
+        298782:
+          position: 6,2
+          _rotation: East
+        298781:
+          position: 8,2
+          _rotation: East
+    - type: ContainerContainer
+      containers:
+        storagebase: !type:Container
+          ents:
+          - 298792
+          - 298791
+          - 298790
+          - 298789
+          - 298788
+          - 298787
+          - 298780
+          - 298779
+          - 298778
+          - 298786
+          - 298785
+          - 298784
+          - 298783
+          - 298782
+          - 298781
+          showEnts: False
+          occludes: True
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: UseDelay
+      delays:
+        default:
+          startTime: 499.8328335
+          length: 1
+          endTime: 500.8328335
+        quickInsert:
+          length: 0.5
+        storage:
+          startTime: 499.8328335
+          endTime: 499.8328335
+    - type: InsideEntityStorage
+  - uid: 298793
+    components:
+    - type: Transform
+      parent: 297440
+    - type: Storage
+      storedItems:
+        298808:
+          position: 0,0
+          _rotation: South
+        298807:
+          position: 1,0
+          _rotation: South
+        298806:
+          position: 2,0
+          _rotation: South
+        298805:
+          position: 3,0
+          _rotation: South
+        298804:
+          position: 4,0
+          _rotation: South
+        298803:
+          position: 5,0
+          _rotation: South
+        298796:
+          position: 6,0
+          _rotation: South
+        298795:
+          position: 7,0
+          _rotation: South
+        298794:
+          position: 8,0
+          _rotation: South
+        298802:
+          position: 9,0
+          _rotation: South
+        298801:
+          position: 0,2
+          _rotation: East
+        298800:
+          position: 2,2
+          _rotation: East
+        298799:
+          position: 4,2
+          _rotation: East
+        298798:
+          position: 6,2
+          _rotation: East
+        298797:
+          position: 8,2
+          _rotation: East
+    - type: ContainerContainer
+      containers:
+        storagebase: !type:Container
+          ents:
+          - 298808
+          - 298807
+          - 298806
+          - 298805
+          - 298804
+          - 298803
+          - 298796
+          - 298795
+          - 298794
+          - 298802
+          - 298801
+          - 298800
+          - 298799
+          - 298798
+          - 298797
+          showEnts: False
+          occludes: True
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: UseDelay
+      delays:
+        default:
+          length: 1
+        quickInsert:
+          length: 0.5
+        storage: {}
+    - type: InsideEntityStorage
 - proto: BoxCandleSmall
   entities:
   - uid: 1889
@@ -726808,6 +727386,306 @@ entities:
       parent: 1
       rot: 1.5707963267948966 rad
       pos: -51.50123,-115.34481
+  - uid: 298790
+    components:
+    - type: Transform
+      parent: 298777
+    - type: UseDelay
+      delays:
+        default:
+          startTime: 0
+          length: 1
+          endTime: 0
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: Fixtures
+      fixtures:
+        fix1:
+          shape: !type:PolygonShape
+            vertices:
+            - -0.25,-0.25
+            - 0.25,-0.25
+            - 0.25,0.25
+            - -0.25,0.25
+            radius: 0.01
+          restitution: 0.3
+          hard: True
+          friction: 0.2
+          density: 20
+          mask:
+          - Impassable
+          - HighImpassable
+          layer: []
+        flammable:
+          shape: !type:PhysShapeCircle
+            radius: 0.35
+            position: 0,0
+          restitution: 0
+          hard: False
+          friction: 0.4
+          density: 1
+          mask:
+          - TableLayer
+          - HighImpassable
+          - LowImpassable
+          - BulletImpassable
+          - InteractImpassable
+          - Opaque
+          layer: []
+  - uid: 298791
+    components:
+    - type: Transform
+      parent: 298777
+    - type: UseDelay
+      delays:
+        default:
+          startTime: 0
+          length: 1
+          endTime: 0
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: Fixtures
+      fixtures:
+        fix1:
+          shape: !type:PolygonShape
+            vertices:
+            - -0.25,-0.25
+            - 0.25,-0.25
+            - 0.25,0.25
+            - -0.25,0.25
+            radius: 0.01
+          restitution: 0.3
+          hard: True
+          friction: 0.2
+          density: 20
+          mask:
+          - Impassable
+          - HighImpassable
+          layer: []
+        flammable:
+          shape: !type:PhysShapeCircle
+            radius: 0.35
+            position: 0,0
+          restitution: 0
+          hard: False
+          friction: 0.4
+          density: 1
+          mask:
+          - TableLayer
+          - HighImpassable
+          - LowImpassable
+          - BulletImpassable
+          - InteractImpassable
+          - Opaque
+          layer: []
+  - uid: 298792
+    components:
+    - type: Transform
+      parent: 298777
+    - type: UseDelay
+      delays:
+        default:
+          startTime: 0
+          length: 1
+          endTime: 0
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: Fixtures
+      fixtures:
+        fix1:
+          shape: !type:PolygonShape
+            vertices:
+            - -0.25,-0.25
+            - 0.25,-0.25
+            - 0.25,0.25
+            - -0.25,0.25
+            radius: 0.01
+          restitution: 0.3
+          hard: True
+          friction: 0.2
+          density: 20
+          mask:
+          - Impassable
+          - HighImpassable
+          layer: []
+        flammable:
+          shape: !type:PhysShapeCircle
+            radius: 0.35
+            position: 0,0
+          restitution: 0
+          hard: False
+          friction: 0.4
+          density: 1
+          mask:
+          - TableLayer
+          - HighImpassable
+          - LowImpassable
+          - BulletImpassable
+          - InteractImpassable
+          - Opaque
+          layer: []
+  - uid: 298806
+    components:
+    - type: Transform
+      parent: 298793
+    - type: UseDelay
+      delays:
+        default:
+          startTime: 0
+          length: 1
+          endTime: 0
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: Fixtures
+      fixtures:
+        fix1:
+          shape: !type:PolygonShape
+            vertices:
+            - -0.25,-0.25
+            - 0.25,-0.25
+            - 0.25,0.25
+            - -0.25,0.25
+            radius: 0.01
+          restitution: 0.3
+          hard: True
+          friction: 0.2
+          density: 20
+          mask:
+          - Impassable
+          - HighImpassable
+          layer: []
+        flammable:
+          shape: !type:PhysShapeCircle
+            radius: 0.35
+            position: 0,0
+          restitution: 0
+          hard: False
+          friction: 0.4
+          density: 1
+          mask:
+          - TableLayer
+          - HighImpassable
+          - LowImpassable
+          - BulletImpassable
+          - InteractImpassable
+          - Opaque
+          layer: []
+  - uid: 298807
+    components:
+    - type: Transform
+      parent: 298793
+    - type: UseDelay
+      delays:
+        default:
+          startTime: 0
+          length: 1
+          endTime: 0
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: Fixtures
+      fixtures:
+        fix1:
+          shape: !type:PolygonShape
+            vertices:
+            - -0.25,-0.25
+            - 0.25,-0.25
+            - 0.25,0.25
+            - -0.25,0.25
+            radius: 0.01
+          restitution: 0.3
+          hard: True
+          friction: 0.2
+          density: 20
+          mask:
+          - Impassable
+          - HighImpassable
+          layer: []
+        flammable:
+          shape: !type:PhysShapeCircle
+            radius: 0.35
+            position: 0,0
+          restitution: 0
+          hard: False
+          friction: 0.4
+          density: 1
+          mask:
+          - TableLayer
+          - HighImpassable
+          - LowImpassable
+          - BulletImpassable
+          - InteractImpassable
+          - Opaque
+          layer: []
+  - uid: 298808
+    components:
+    - type: Transform
+      parent: 298793
+    - type: UseDelay
+      delays:
+        default:
+          startTime: 0
+          length: 1
+          endTime: 0
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: Fixtures
+      fixtures:
+        fix1:
+          shape: !type:PolygonShape
+            vertices:
+            - -0.25,-0.25
+            - 0.25,-0.25
+            - 0.25,0.25
+            - -0.25,0.25
+            radius: 0.01
+          restitution: 0.3
+          hard: True
+          friction: 0.2
+          density: 20
+          mask:
+          - Impassable
+          - HighImpassable
+          layer: []
+        flammable:
+          shape: !type:PhysShapeCircle
+            radius: 0.35
+            position: 0,0
+          restitution: 0
+          hard: False
+          friction: 0.4
+          density: 1
+          mask:
+          - TableLayer
+          - HighImpassable
+          - LowImpassable
+          - BulletImpassable
+          - InteractImpassable
+          - Opaque
+          layer: []
 - proto: CandleBlackInfinite
   entities:
   - uid: 8281
@@ -727103,6 +727981,306 @@ entities:
     - type: Transform
       parent: 1
       pos: -138.87679,-138.21587
+  - uid: 298784
+    components:
+    - type: Transform
+      parent: 298777
+    - type: UseDelay
+      delays:
+        default:
+          startTime: 0
+          length: 1
+          endTime: 0
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: Fixtures
+      fixtures:
+        fix1:
+          shape: !type:PolygonShape
+            vertices:
+            - -0.25,-0.25
+            - 0.25,-0.25
+            - 0.25,0.25
+            - -0.25,0.25
+            radius: 0.01
+          restitution: 0.3
+          hard: True
+          friction: 0.2
+          density: 20
+          mask:
+          - Impassable
+          - HighImpassable
+          layer: []
+        flammable:
+          shape: !type:PhysShapeCircle
+            radius: 0.35
+            position: 0,0
+          restitution: 0
+          hard: False
+          friction: 0.4
+          density: 1
+          mask:
+          - TableLayer
+          - HighImpassable
+          - LowImpassable
+          - BulletImpassable
+          - InteractImpassable
+          - Opaque
+          layer: []
+  - uid: 298785
+    components:
+    - type: Transform
+      parent: 298777
+    - type: UseDelay
+      delays:
+        default:
+          startTime: 0
+          length: 1
+          endTime: 0
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: Fixtures
+      fixtures:
+        fix1:
+          shape: !type:PolygonShape
+            vertices:
+            - -0.25,-0.25
+            - 0.25,-0.25
+            - 0.25,0.25
+            - -0.25,0.25
+            radius: 0.01
+          restitution: 0.3
+          hard: True
+          friction: 0.2
+          density: 20
+          mask:
+          - Impassable
+          - HighImpassable
+          layer: []
+        flammable:
+          shape: !type:PhysShapeCircle
+            radius: 0.35
+            position: 0,0
+          restitution: 0
+          hard: False
+          friction: 0.4
+          density: 1
+          mask:
+          - TableLayer
+          - HighImpassable
+          - LowImpassable
+          - BulletImpassable
+          - InteractImpassable
+          - Opaque
+          layer: []
+  - uid: 298786
+    components:
+    - type: Transform
+      parent: 298777
+    - type: UseDelay
+      delays:
+        default:
+          startTime: 0
+          length: 1
+          endTime: 0
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: Fixtures
+      fixtures:
+        fix1:
+          shape: !type:PolygonShape
+            vertices:
+            - -0.25,-0.25
+            - 0.25,-0.25
+            - 0.25,0.25
+            - -0.25,0.25
+            radius: 0.01
+          restitution: 0.3
+          hard: True
+          friction: 0.2
+          density: 20
+          mask:
+          - Impassable
+          - HighImpassable
+          layer: []
+        flammable:
+          shape: !type:PhysShapeCircle
+            radius: 0.35
+            position: 0,0
+          restitution: 0
+          hard: False
+          friction: 0.4
+          density: 1
+          mask:
+          - TableLayer
+          - HighImpassable
+          - LowImpassable
+          - BulletImpassable
+          - InteractImpassable
+          - Opaque
+          layer: []
+  - uid: 298800
+    components:
+    - type: Transform
+      parent: 298793
+    - type: UseDelay
+      delays:
+        default:
+          startTime: 0
+          length: 1
+          endTime: 0
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: Fixtures
+      fixtures:
+        fix1:
+          shape: !type:PolygonShape
+            vertices:
+            - -0.25,-0.25
+            - 0.25,-0.25
+            - 0.25,0.25
+            - -0.25,0.25
+            radius: 0.01
+          restitution: 0.3
+          hard: True
+          friction: 0.2
+          density: 20
+          mask:
+          - Impassable
+          - HighImpassable
+          layer: []
+        flammable:
+          shape: !type:PhysShapeCircle
+            radius: 0.35
+            position: 0,0
+          restitution: 0
+          hard: False
+          friction: 0.4
+          density: 1
+          mask:
+          - TableLayer
+          - HighImpassable
+          - LowImpassable
+          - BulletImpassable
+          - InteractImpassable
+          - Opaque
+          layer: []
+  - uid: 298801
+    components:
+    - type: Transform
+      parent: 298793
+    - type: UseDelay
+      delays:
+        default:
+          startTime: 0
+          length: 1
+          endTime: 0
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: Fixtures
+      fixtures:
+        fix1:
+          shape: !type:PolygonShape
+            vertices:
+            - -0.25,-0.25
+            - 0.25,-0.25
+            - 0.25,0.25
+            - -0.25,0.25
+            radius: 0.01
+          restitution: 0.3
+          hard: True
+          friction: 0.2
+          density: 20
+          mask:
+          - Impassable
+          - HighImpassable
+          layer: []
+        flammable:
+          shape: !type:PhysShapeCircle
+            radius: 0.35
+            position: 0,0
+          restitution: 0
+          hard: False
+          friction: 0.4
+          density: 1
+          mask:
+          - TableLayer
+          - HighImpassable
+          - LowImpassable
+          - BulletImpassable
+          - InteractImpassable
+          - Opaque
+          layer: []
+  - uid: 298802
+    components:
+    - type: Transform
+      parent: 298793
+    - type: UseDelay
+      delays:
+        default:
+          startTime: 0
+          length: 1
+          endTime: 0
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: Fixtures
+      fixtures:
+        fix1:
+          shape: !type:PolygonShape
+            vertices:
+            - -0.25,-0.25
+            - 0.25,-0.25
+            - 0.25,0.25
+            - -0.25,0.25
+            radius: 0.01
+          restitution: 0.3
+          hard: True
+          friction: 0.2
+          density: 20
+          mask:
+          - Impassable
+          - HighImpassable
+          layer: []
+        flammable:
+          shape: !type:PhysShapeCircle
+            radius: 0.35
+            position: 0,0
+          restitution: 0
+          hard: False
+          friction: 0.4
+          density: 1
+          mask:
+          - TableLayer
+          - HighImpassable
+          - LowImpassable
+          - BulletImpassable
+          - InteractImpassable
+          - Opaque
+          layer: []
 - proto: CandleGreenInfinite
   entities:
   - uid: 8330
@@ -727528,6 +728706,306 @@ entities:
     - type: Transform
       parent: 1
       pos: 225.28972,236.63159
+  - uid: 298778
+    components:
+    - type: Transform
+      parent: 298777
+    - type: UseDelay
+      delays:
+        default:
+          startTime: 0
+          length: 1
+          endTime: 0
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: Fixtures
+      fixtures:
+        fix1:
+          shape: !type:PolygonShape
+            vertices:
+            - -0.25,-0.25
+            - 0.25,-0.25
+            - 0.25,0.25
+            - -0.25,0.25
+            radius: 0.01
+          restitution: 0.3
+          hard: True
+          friction: 0.2
+          density: 20
+          mask:
+          - Impassable
+          - HighImpassable
+          layer: []
+        flammable:
+          shape: !type:PhysShapeCircle
+            radius: 0.35
+            position: 0,0
+          restitution: 0
+          hard: False
+          friction: 0.4
+          density: 1
+          mask:
+          - TableLayer
+          - HighImpassable
+          - LowImpassable
+          - BulletImpassable
+          - InteractImpassable
+          - Opaque
+          layer: []
+  - uid: 298779
+    components:
+    - type: Transform
+      parent: 298777
+    - type: UseDelay
+      delays:
+        default:
+          startTime: 0
+          length: 1
+          endTime: 0
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: Fixtures
+      fixtures:
+        fix1:
+          shape: !type:PolygonShape
+            vertices:
+            - -0.25,-0.25
+            - 0.25,-0.25
+            - 0.25,0.25
+            - -0.25,0.25
+            radius: 0.01
+          restitution: 0.3
+          hard: True
+          friction: 0.2
+          density: 20
+          mask:
+          - Impassable
+          - HighImpassable
+          layer: []
+        flammable:
+          shape: !type:PhysShapeCircle
+            radius: 0.35
+            position: 0,0
+          restitution: 0
+          hard: False
+          friction: 0.4
+          density: 1
+          mask:
+          - TableLayer
+          - HighImpassable
+          - LowImpassable
+          - BulletImpassable
+          - InteractImpassable
+          - Opaque
+          layer: []
+  - uid: 298780
+    components:
+    - type: Transform
+      parent: 298777
+    - type: UseDelay
+      delays:
+        default:
+          startTime: 0
+          length: 1
+          endTime: 0
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: Fixtures
+      fixtures:
+        fix1:
+          shape: !type:PolygonShape
+            vertices:
+            - -0.25,-0.25
+            - 0.25,-0.25
+            - 0.25,0.25
+            - -0.25,0.25
+            radius: 0.01
+          restitution: 0.3
+          hard: True
+          friction: 0.2
+          density: 20
+          mask:
+          - Impassable
+          - HighImpassable
+          layer: []
+        flammable:
+          shape: !type:PhysShapeCircle
+            radius: 0.35
+            position: 0,0
+          restitution: 0
+          hard: False
+          friction: 0.4
+          density: 1
+          mask:
+          - TableLayer
+          - HighImpassable
+          - LowImpassable
+          - BulletImpassable
+          - InteractImpassable
+          - Opaque
+          layer: []
+  - uid: 298794
+    components:
+    - type: Transform
+      parent: 298793
+    - type: UseDelay
+      delays:
+        default:
+          startTime: 0
+          length: 1
+          endTime: 0
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: Fixtures
+      fixtures:
+        fix1:
+          shape: !type:PolygonShape
+            vertices:
+            - -0.25,-0.25
+            - 0.25,-0.25
+            - 0.25,0.25
+            - -0.25,0.25
+            radius: 0.01
+          restitution: 0.3
+          hard: True
+          friction: 0.2
+          density: 20
+          mask:
+          - Impassable
+          - HighImpassable
+          layer: []
+        flammable:
+          shape: !type:PhysShapeCircle
+            radius: 0.35
+            position: 0,0
+          restitution: 0
+          hard: False
+          friction: 0.4
+          density: 1
+          mask:
+          - TableLayer
+          - HighImpassable
+          - LowImpassable
+          - BulletImpassable
+          - InteractImpassable
+          - Opaque
+          layer: []
+  - uid: 298795
+    components:
+    - type: Transform
+      parent: 298793
+    - type: UseDelay
+      delays:
+        default:
+          startTime: 0
+          length: 1
+          endTime: 0
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: Fixtures
+      fixtures:
+        fix1:
+          shape: !type:PolygonShape
+            vertices:
+            - -0.25,-0.25
+            - 0.25,-0.25
+            - 0.25,0.25
+            - -0.25,0.25
+            radius: 0.01
+          restitution: 0.3
+          hard: True
+          friction: 0.2
+          density: 20
+          mask:
+          - Impassable
+          - HighImpassable
+          layer: []
+        flammable:
+          shape: !type:PhysShapeCircle
+            radius: 0.35
+            position: 0,0
+          restitution: 0
+          hard: False
+          friction: 0.4
+          density: 1
+          mask:
+          - TableLayer
+          - HighImpassable
+          - LowImpassable
+          - BulletImpassable
+          - InteractImpassable
+          - Opaque
+          layer: []
+  - uid: 298796
+    components:
+    - type: Transform
+      parent: 298793
+    - type: UseDelay
+      delays:
+        default:
+          startTime: 0
+          length: 1
+          endTime: 0
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: Fixtures
+      fixtures:
+        fix1:
+          shape: !type:PolygonShape
+            vertices:
+            - -0.25,-0.25
+            - 0.25,-0.25
+            - 0.25,0.25
+            - -0.25,0.25
+            radius: 0.01
+          restitution: 0.3
+          hard: True
+          friction: 0.2
+          density: 20
+          mask:
+          - Impassable
+          - HighImpassable
+          layer: []
+        flammable:
+          shape: !type:PhysShapeCircle
+            radius: 0.35
+            position: 0,0
+          restitution: 0
+          hard: False
+          friction: 0.4
+          density: 1
+          mask:
+          - TableLayer
+          - HighImpassable
+          - LowImpassable
+          - BulletImpassable
+          - InteractImpassable
+          - Opaque
+          layer: []
 - proto: CandleRedInfinite
   entities:
   - uid: 8379
@@ -738168,11 +739646,48 @@ entities:
     - type: Transform
       parent: 1
       pos: 231.5,-56.5
+    - type: ContainerContainer
+      containers:
+        entity_storage: !type:Container
+          ents:
+          - 298773
+          - 298766
+          - 298793
+          - 298771
+          - 298777
+          - 298770
+          - 298769
+          - 298765
+          - 298775
+          showEnts: False
+          occludes: True
+        paper_label: !type:ContainerSlot
+          ent: null
+          showEnts: False
+          occludes: True
   - uid: 297976
     components:
     - type: Transform
       parent: 1
       pos: 254.5,-55.5
+    - type: ContainerContainer
+      containers:
+        entity_storage: !type:Container
+          ents:
+          - 298821
+          - 298811
+          - 298823
+          - 298819
+          - 298817
+          - 298809
+          - 298813
+          - 298815
+          showEnts: False
+          occludes: True
+        paper_label: !type:ContainerSlot
+          ent: null
+          showEnts: False
+          occludes: True
 - proto: ClosetDouble
   entities:
   - uid: 1884
@@ -738383,11 +739898,43 @@ entities:
     - type: Transform
       parent: 1
       pos: 245.5,-82.5
+    - type: ContainerContainer
+      containers:
+        entity_storage: !type:Container
+          ents:
+          - 298742
+          - 298745
+          - 298739
+          - 298736
+          showEnts: False
+          occludes: True
+        paper_label: !type:ContainerSlot
+          ent: null
+          showEnts: False
+          occludes: True
   - uid: 298377
     components:
     - type: Transform
       parent: 1
       pos: 244.5,-82.5
+    - type: ContainerContainer
+      containers:
+        entity_storage: !type:Container
+          ents:
+          - 298754
+          - 298749
+          - 298757
+          - 298750
+          - 298751
+          - 298759
+          - 298748
+          - 298760
+          showEnts: False
+          occludes: True
+        paper_label: !type:ContainerSlot
+          ent: null
+          showEnts: False
+          occludes: True
 - proto: ClosetL3Virology
   entities:
   - uid: 255986
@@ -742620,6 +744167,25 @@ entities:
       parent: 1
       rot: -1.5707963267948966 rad
       pos: 227.41507,-56.28418
+  - uid: 298775
+    components:
+    - type: Transform
+      parent: 297440
+    - type: SolutionContainerManager
+      solutions: null
+      containers:
+      - food
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: ContainerContainer
+      containers:
+        solution@food: !type:ContainerSlot
+          ent: 298776
+    - type: InsideEntityStorage
 - proto: ClothingNeckCrucifixColor
   entities:
   - uid: 11105
@@ -743537,6 +745103,25 @@ entities:
       containers:
         solution@food: !type:ContainerSlot
           ent: 298669
+  - uid: 298773
+    components:
+    - type: Transform
+      parent: 297440
+    - type: SolutionContainerManager
+      solutions: null
+      containers:
+      - food
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: ContainerContainer
+      containers:
+        solution@food: !type:ContainerSlot
+          ent: 298774
+    - type: InsideEntityStorage
 - proto: ClothingNeckScarfStripedBlack
   entities:
   - uid: 11169
@@ -743583,6 +745168,25 @@ entities:
       linearDamping: 0
       canCollide: False
       angularDamping: 0
+  - uid: 298771
+    components:
+    - type: Transform
+      parent: 297440
+    - type: SolutionContainerManager
+      solutions: null
+      containers:
+      - food
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: ContainerContainer
+      containers:
+        solution@food: !type:ContainerSlot
+          ent: 298772
+    - type: InsideEntityStorage
 - proto: ClothingNeckTieBlack
   entities:
   - uid: 2084
@@ -744965,6 +746569,38 @@ entities:
       linearDamping: 0
       canCollide: False
       angularDamping: 0
+  - uid: 298819
+    components:
+    - type: Transform
+      parent: 297976
+    - type: SuitSensor
+      station: 360283
+      nextUpdate: 1.1170766
+      mode: SensorBinary
+    - type: DeviceNetwork
+      transmitFrequency: 1262
+      address: 16AC-98E6
+    - type: SolutionContainerManager
+      solutions: null
+      containers:
+      - food
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: ContainerContainer
+      containers:
+        solution@food: !type:ContainerSlot
+          ent: 298820
+    - type: Forensics
+      scent: 3EF97C4474
+      residues: []
+      fingerprints: []
+      fibers: []
+      dNAs: []
+    - type: InsideEntityStorage
 - proto: ClothingUniformJumpskirtDressVictorianBlack
   entities:
   - uid: 89
@@ -748063,6 +749699,18 @@ entities:
     - type: Transform
       parent: 1
       pos: 229.5,-83.5
+    - type: Storage
+      storedItems:
+        298761:
+          position: 0,0
+          _rotation: South
+    - type: ContainerContainer
+      containers:
+        storagebase: !type:Container
+          ents:
+          - 298761
+          showEnts: False
+          occludes: True
   - uid: 298311
     components:
     - type: Transform
@@ -748073,6 +749721,22 @@ entities:
     - type: Transform
       parent: 1
       pos: 234.5,-79.5
+    - type: Storage
+      storedItems:
+        298763:
+          position: 1,0
+          _rotation: South
+        298762:
+          position: 3,1
+          _rotation: South
+    - type: ContainerContainer
+      containers:
+        storagebase: !type:Container
+          ents:
+          - 298763
+          - 298762
+          showEnts: False
+          occludes: True
   - uid: 298313
     components:
     - type: Transform
@@ -748083,6 +749747,18 @@ entities:
     - type: Transform
       parent: 1
       pos: 231.5,-82.5
+    - type: Storage
+      storedItems:
+        298764:
+          position: 1,0
+          _rotation: South
+    - type: ContainerContainer
+      containers:
+        storagebase: !type:Container
+          ents:
+          - 298764
+          showEnts: False
+          occludes: True
 - proto: CrateFootlocker
   entities:
   - uid: 11752
@@ -753857,6 +755533,46 @@ entities:
       parent: 1
       rot: -1.5707963267948966 rad
       pos: 48.606033,-61.003284
+  - uid: 298833
+    components:
+    - type: Transform
+      parent: 298001
+    - type: SolutionContainerManager
+      solutions: null
+      containers:
+      - drink
+    - type: MeleeWeapon
+      nextAttack: -3306.8084956
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: ContainerContainer
+      containers:
+        solution@drink: !type:ContainerSlot
+          ent: 298834
+  - uid: 298841
+    components:
+    - type: Transform
+      parent: 298004
+    - type: SolutionContainerManager
+      solutions: null
+      containers:
+      - drink
+    - type: MeleeWeapon
+      nextAttack: -3301.5418342
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: ContainerContainer
+      containers:
+        solution@drink: !type:ContainerSlot
+          ent: 298842
 - proto: DrinkGildlagerBottleFull
   entities:
   - uid: 1698
@@ -754881,6 +756597,26 @@ entities:
     - type: Transform
       parent: 1
       pos: -39.47237,-269.2799
+  - uid: 298837
+    components:
+    - type: Transform
+      parent: 298002
+    - type: SolutionContainerManager
+      solutions: null
+      containers:
+      - drink
+    - type: MeleeWeapon
+      nextAttack: -3305.0418307
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: ContainerContainer
+      containers:
+        solution@drink: !type:ContainerSlot
+          ent: 298838
 - proto: DrinkMug
   entities:
   - uid: 12501
@@ -780059,6 +781795,66 @@ entities:
       canCollide: False
       angularDamping: 0
     - type: InsideEntityStorage
+  - uid: 298695
+    components:
+    - type: Transform
+      parent: 298305
+    - type: BallisticAmmoProvider
+      unspawnedCount: 25
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+  - uid: 298706
+    components:
+    - type: Transform
+      parent: 298306
+    - type: BallisticAmmoProvider
+      unspawnedCount: 25
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+  - uid: 298713
+    components:
+    - type: Transform
+      parent: 298309
+    - type: BallisticAmmoProvider
+      unspawnedCount: 25
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+  - uid: 298721
+    components:
+    - type: Transform
+      parent: 298318
+    - type: BallisticAmmoProvider
+      unspawnedCount: 25
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+  - uid: 298753
+    components:
+    - type: Transform
+      parent: 298751
+    - type: BallisticAmmoProvider
+      unspawnedCount: 25
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
 - proto: Magazine556Rifle
   entities:
   - uid: 9439
@@ -780999,6 +782795,30 @@ entities:
       canCollide: False
       angularDamping: 0
     - type: InsideEntityStorage
+  - uid: 298705
+    components:
+    - type: Transform
+      parent: 298306
+    - type: BallisticAmmoProvider
+      unspawnedCount: 32
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+  - uid: 298717
+    components:
+    - type: Transform
+      parent: 298316
+    - type: BallisticAmmoProvider
+      unspawnedCount: 32
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
 - proto: MagazineBox45
   entities:
   - uid: 16366
@@ -1412643,6 +1414463,26 @@ entities:
     - type: Transform
       parent: 1
       pos: -18.734518,-263.35886
+  - uid: 298708
+    components:
+    - type: Transform
+      parent: 298309
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+  - uid: 298732
+    components:
+    - type: Transform
+      parent: 298317
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
 - proto: ModularReceiver
   entities:
   - uid: 78450
@@ -1412840,6 +1414680,12 @@ entities:
       parent: 134865
     - type: InstantAction
       container: 134865
+  - uid: 298699
+    components:
+    - type: Transform
+      parent: 298698
+    - type: InstantAction
+      container: 96101
 - proto: N14AgaveJam
   entities:
   - uid: 78478
@@ -1412940,6 +1414786,18 @@ entities:
       canCollide: False
       angularDamping: 0
     - type: InsideEntityStorage
+  - uid: 298761
+    components:
+    - type: Transform
+      parent: 298310
+    - type: BallisticAmmoProvider
+      unspawnedCount: 80
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
 - proto: N14AmmoBox12gauge
   entities:
   - uid: 10352
@@ -1412975,6 +1414833,30 @@ entities:
       canCollide: False
       angularDamping: 0
     - type: InsideEntityStorage
+  - uid: 298707
+    components:
+    - type: Transform
+      parent: 298309
+    - type: BallisticAmmoProvider
+      unspawnedCount: 30
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+  - uid: 298735
+    components:
+    - type: Transform
+      parent: 298315
+    - type: BallisticAmmoProvider
+      unspawnedCount: 30
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
 - proto: N14AmmoBox45-70
   entities:
   - uid: 10354
@@ -1430016,6 +1431898,24 @@ entities:
         actions: !type:Container
           ents:
           - 161700
+  - uid: 298698
+    components:
+    - type: Transform
+      parent: 298306
+    - type: Scope
+      scopingToggleActionEntity: 96102
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: ActionsContainer
+    - type: ContainerContainer
+      containers:
+        actions: !type:Container
+          ents:
+          - 298699
 - proto: N14BioMedGel
   entities:
   - uid: 81185
@@ -1433191,6 +1435091,16 @@ entities:
     - type: Transform
       parent: 1
       pos: -54.75506,-140.61711
+  - uid: 298756
+    components:
+    - type: Transform
+      parent: 298754
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
 - proto: N14CartridgePistol127
   entities:
   - uid: 81626
@@ -1457665,6 +1459575,44 @@ entities:
     - type: Transform
       parent: 1
       pos: 149.3986,40.666958
+  - uid: 298813
+    components:
+    - type: Transform
+      parent: 297976
+    - type: SolutionContainerManager
+      solutions: null
+      containers:
+      - food
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: ContainerContainer
+      containers:
+        solution@food: !type:ContainerSlot
+          ent: 298814
+    - type: InsideEntityStorage
+  - uid: 298815
+    components:
+    - type: Transform
+      parent: 297976
+    - type: SolutionContainerManager
+      solutions: null
+      containers:
+      - food
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: ContainerContainer
+      containers:
+        solution@food: !type:ContainerSlot
+          ent: 298816
+    - type: InsideEntityStorage
 - proto: N14ClothingUniformJumpsuitCowboyGrey
   entities:
   - uid: 10840
@@ -1749422,6 +1751370,60 @@ entities:
         solution@food: !type:ContainerSlot
           ent: 298684
     - type: InsideEntityStorage
+  - uid: 298692
+    components:
+    - type: Transform
+      parent: 298305
+    - type: SolutionContainerManager
+      solutions: null
+      containers:
+      - food
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: ContainerContainer
+      containers:
+        solution@food: !type:ContainerSlot
+          ent: 298693
+  - uid: 298696
+    components:
+    - type: Transform
+      parent: 298306
+    - type: SolutionContainerManager
+      solutions: null
+      containers:
+      - food
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: ContainerContainer
+      containers:
+        solution@food: !type:ContainerSlot
+          ent: 298697
+  - uid: 298715
+    components:
+    - type: Transform
+      parent: 298316
+    - type: SolutionContainerManager
+      solutions: null
+      containers:
+      - food
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: ContainerContainer
+      containers:
+        solution@food: !type:ContainerSlot
+          ent: 298716
 - proto: N14HemostatRusted
   entities:
   - uid: 261918
@@ -1754607,6 +1756609,86 @@ entities:
     - type: Transform
       parent: 1
       pos: -39.179256,-269.44278
+  - uid: 298829
+    components:
+    - type: Transform
+      parent: 298001
+    - type: SolutionContainerManager
+      solutions: null
+      containers:
+      - drink
+    - type: MeleeWeapon
+      nextAttack: -3324.3751447
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: ContainerContainer
+      containers:
+        solution@drink: !type:ContainerSlot
+          ent: 298830
+  - uid: 298831
+    components:
+    - type: Transform
+      parent: 298001
+    - type: SolutionContainerManager
+      solutions: null
+      containers:
+      - drink
+    - type: MeleeWeapon
+      nextAttack: -3323.3084791
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: ContainerContainer
+      containers:
+        solution@drink: !type:ContainerSlot
+          ent: 298832
+  - uid: 298835
+    components:
+    - type: Transform
+      parent: 298002
+    - type: SolutionContainerManager
+      solutions: null
+      containers:
+      - drink
+    - type: MeleeWeapon
+      nextAttack: -3321.1418146
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: ContainerContainer
+      containers:
+        solution@drink: !type:ContainerSlot
+          ent: 298836
+  - uid: 298839
+    components:
+    - type: Transform
+      parent: 298004
+    - type: SolutionContainerManager
+      solutions: null
+      containers:
+      - drink
+    - type: MeleeWeapon
+      nextAttack: -3319.3418164
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: ContainerContainer
+      containers:
+        solution@drink: !type:ContainerSlot
+          ent: 298840
 - proto: N14JunkClock
   entities:
   - uid: 131065
@@ -1787037,6 +1789119,126 @@ entities:
       linearDamping: 0
       canCollide: False
       angularDamping: 0
+  - uid: 298690
+    components:
+    - type: Transform
+      parent: 298305
+    - type: BallisticAmmoProvider
+      unspawnedCount: 8
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+  - uid: 298691
+    components:
+    - type: Transform
+      parent: 298305
+    - type: BallisticAmmoProvider
+      unspawnedCount: 8
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+  - uid: 298718
+    components:
+    - type: Transform
+      parent: 298318
+    - type: BallisticAmmoProvider
+      unspawnedCount: 8
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+  - uid: 298727
+    components:
+    - type: Transform
+      parent: 298307
+    - type: BallisticAmmoProvider
+      unspawnedCount: 8
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+  - uid: 298734
+    components:
+    - type: Transform
+      parent: 298315
+    - type: BallisticAmmoProvider
+      unspawnedCount: 8
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+  - uid: 298737
+    components:
+    - type: Transform
+      parent: 298736
+    - type: BallisticAmmoProvider
+      unspawnedCount: 8
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+  - uid: 298740
+    components:
+    - type: Transform
+      parent: 298739
+    - type: BallisticAmmoProvider
+      unspawnedCount: 8
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+  - uid: 298743
+    components:
+    - type: Transform
+      parent: 298742
+    - type: BallisticAmmoProvider
+      unspawnedCount: 8
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+  - uid: 298746
+    components:
+    - type: Transform
+      parent: 298745
+    - type: BallisticAmmoProvider
+      unspawnedCount: 8
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+  - uid: 298767
+    components:
+    - type: Transform
+      parent: 298766
+    - type: BallisticAmmoProvider
+      unspawnedCount: 8
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
 - proto: N14MagazinePistol9mm
   entities:
   - uid: 2198
@@ -1787553,6 +1789755,42 @@ entities:
       pos: -77.38699,-146.37611
     - type: BallisticAmmoProvider
       unspawnedCount: 8
+  - uid: 298714
+    components:
+    - type: Transform
+      parent: 298316
+    - type: BallisticAmmoProvider
+      unspawnedCount: 8
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+  - uid: 298722
+    components:
+    - type: Transform
+      parent: 298314
+    - type: BallisticAmmoProvider
+      unspawnedCount: 8
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+  - uid: 298758
+    components:
+    - type: Transform
+      parent: 298757
+    - type: BallisticAmmoProvider
+      unspawnedCount: 8
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
 - proto: N14MagazineShotgun20
   entities:
   - uid: 2311
@@ -1787725,6 +1789963,54 @@ entities:
       pos: -64.69869,-146.64174
     - type: BallisticAmmoProvider
       unspawnedCount: 35
+  - uid: 298755
+    components:
+    - type: Transform
+      parent: 298754
+    - type: BallisticAmmoProvider
+      unspawnedCount: 35
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+  - uid: 298762
+    components:
+    - type: Transform
+      parent: 298312
+    - type: BallisticAmmoProvider
+      unspawnedCount: 35
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+  - uid: 298763
+    components:
+    - type: Transform
+      parent: 298312
+    - type: BallisticAmmoProvider
+      unspawnedCount: 35
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+  - uid: 298764
+    components:
+    - type: Transform
+      parent: 298319
+    - type: BallisticAmmoProvider
+      unspawnedCount: 35
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
 - proto: N14MagazineSMG12mm
   entities:
   - uid: 10454
@@ -1813083,30 +1815369,166 @@ entities:
       parent: 1
       rot: -1.5707963267948966 rad
       pos: 234.5,-77.5
+    - type: Storage
+      storedItems:
+        298691:
+          position: 0,0
+          _rotation: South
+        298690:
+          position: 8,0
+          _rotation: South
+        298695:
+          position: 5,2
+          _rotation: South
+        298689:
+          position: 6,1
+          _rotation: South
+        298692:
+          position: 2,2
+          _rotation: South
+        298694:
+          position: 8,2
+          _rotation: South
+    - type: ContainerContainer
+      containers:
+        storagebase: !type:Container
+          ents:
+          - 298691
+          - 298695
+          - 298690
+          - 298689
+          - 298692
+          - 298694
+          showEnts: False
+          occludes: True
   - uid: 298306
     components:
     - type: Transform
       parent: 1
       rot: -1.5707963267948966 rad
       pos: 228.5,-77.5
+    - type: Storage
+      storedItems:
+        298706:
+          position: 1,0
+          _rotation: South
+        298700:
+          position: 8,2
+          _rotation: South
+        298705:
+          position: 4,1
+          _rotation: South
+        298698:
+          position: 7,0
+          _rotation: South
+        298696:
+          position: 0,1
+          _rotation: South
+        298701:
+          position: 5,2
+          _rotation: South
+    - type: ContainerContainer
+      containers:
+        storagebase: !type:Container
+          ents:
+          - 298706
+          - 298700
+          - 298705
+          - 298698
+          - 298696
+          - 298701
+          showEnts: False
+          occludes: True
   - uid: 298307
     components:
     - type: Transform
       parent: 1
       rot: -1.5707963267948966 rad
       pos: 229.5,-81.5
+    - type: Storage
+      storedItems:
+        298728:
+          position: 2,2
+          _rotation: South
+        298727:
+          position: 4,0
+          _rotation: South
+        298726:
+          position: 9,2
+          _rotation: South
+        298729:
+          position: 5,2
+          _rotation: South
+    - type: ContainerContainer
+      containers:
+        storagebase: !type:Container
+          ents:
+          - 298728
+          - 298727
+          - 298726
+          - 298729
+          showEnts: False
+          occludes: True
   - uid: 298309
     components:
     - type: Transform
       parent: 1
       rot: -1.5707963267948966 rad
       pos: 233.5,-81.5
+    - type: Storage
+      storedItems:
+        298707:
+          position: 0,0
+          _rotation: South
+        298713:
+          position: 6,2
+          _rotation: South
+        298708:
+          position: 3,1
+          _rotation: South
+        298709:
+          position: 7,0
+          _rotation: South
+    - type: ContainerContainer
+      containers:
+        storagebase: !type:Container
+          ents:
+          - 298707
+          - 298713
+          - 298709
+          - 298708
+          showEnts: False
+          occludes: True
   - uid: 298314
     components:
     - type: Transform
       parent: 1
       pos: 232.36235,-77.12113
       anchored: False
+    - type: Storage
+      storedItems:
+        298723:
+          position: 3,1
+          _rotation: South
+        298722:
+          position: 7,2
+          _rotation: South
+        298724:
+          position: 1,2
+          _rotation: South
+        298725:
+          position: 5,0
+          _rotation: South
+    - type: ContainerContainer
+      containers:
+        storagebase: !type:Container
+          ents:
+          - 298723
+          - 298722
+          - 298724
+          - 298725
+          showEnts: False
+          occludes: True
     - type: Physics
       bodyType: Dynamic
   - uid: 298315
@@ -1813115,6 +1815537,26 @@ entities:
       parent: 1
       pos: 229.54985,-77.05863
       anchored: False
+    - type: Storage
+      storedItems:
+        298734:
+          position: 2,1
+          _rotation: South
+        298735:
+          position: 7,0
+          _rotation: South
+        298733:
+          position: 4,2
+          _rotation: South
+    - type: ContainerContainer
+      containers:
+        storagebase: !type:Container
+          ents:
+          - 298734
+          - 298735
+          - 298733
+          showEnts: False
+          occludes: True
     - type: Physics
       bodyType: Dynamic
   - uid: 298316
@@ -1813123,18 +1815565,82 @@ entities:
       parent: 1
       rot: 1.5707963267948966 rad
       pos: 231.5,-81.5
+    - type: Storage
+      storedItems:
+        298714:
+          position: 1,1
+          _rotation: South
+        298717:
+          position: 4,1
+          _rotation: South
+        298715:
+          position: 6,0
+          _rotation: South
+    - type: ContainerContainer
+      containers:
+        storagebase: !type:Container
+          ents:
+          - 298717
+          - 298714
+          - 298715
+          showEnts: False
+          occludes: True
   - uid: 298317
     components:
     - type: Transform
       parent: 1
       rot: 1.5707963267948966 rad
       pos: 231.5,-80.5
+    - type: Storage
+      storedItems:
+        298730:
+          position: 3,1
+          _rotation: South
+        298731:
+          position: 6,0
+          _rotation: South
+        298732:
+          position: 2,2
+          _rotation: South
+    - type: ContainerContainer
+      containers:
+        storagebase: !type:Container
+          ents:
+          - 298730
+          - 298731
+          - 298732
+          showEnts: False
+          occludes: True
   - uid: 298318
     components:
     - type: Transform
       parent: 1
       rot: 1.5707963267948966 rad
       pos: 231.5,-79.5
+    - type: Storage
+      storedItems:
+        298720:
+          position: 0,0
+          _rotation: South
+        298719:
+          position: 5,1
+          _rotation: South
+        298718:
+          position: 2,2
+          _rotation: South
+        298721:
+          position: 8,0
+          _rotation: South
+    - type: ContainerContainer
+      containers:
+        storagebase: !type:Container
+          ents:
+          - 298720
+          - 298719
+          - 298721
+          - 298718
+          showEnts: False
+          occludes: True
 - proto: N14ShelfWood1
   entities:
   - uid: 249
@@ -1813991,11 +1816497,47 @@ entities:
     - type: Transform
       parent: 1
       pos: 248.5,-54.5
+    - type: Storage
+      storedItems:
+        298831:
+          position: 1,2
+          _rotation: South
+        298829:
+          position: 3,1
+          _rotation: South
+        298833:
+          position: 6,2
+          _rotation: South
+    - type: ContainerContainer
+      containers:
+        storagebase: !type:Container
+          ents:
+          - 298829
+          - 298831
+          - 298833
+          showEnts: False
+          occludes: True
   - uid: 298002
     components:
     - type: Transform
       parent: 1
       pos: 249.5,-54.5
+    - type: Storage
+      storedItems:
+        298835:
+          position: 3,1
+          _rotation: South
+        298837:
+          position: 6,1
+          _rotation: South
+    - type: ContainerContainer
+      containers:
+        storagebase: !type:Container
+          ents:
+          - 298835
+          - 298837
+          showEnts: False
+          occludes: True
   - uid: 298003
     components:
     - type: Transform
@@ -1814006,6 +1816548,22 @@ entities:
     - type: Transform
       parent: 1
       pos: 250.5,-54.5
+    - type: Storage
+      storedItems:
+        298839:
+          position: 6,0
+          _rotation: South
+        298841:
+          position: 2,2
+          _rotation: South
+    - type: ContainerContainer
+      containers:
+        storagebase: !type:Container
+          ents:
+          - 298839
+          - 298841
+          showEnts: False
+          occludes: True
   - uid: 298390
     components:
     - type: Transform
@@ -2182235,6 +2184793,21 @@ entities:
     - type: Physics
       linearDamping: 0
       angularDamping: 0
+  - uid: 298765
+    components:
+    - type: Transform
+      parent: 297440
+    - type: Gun
+      nextFire: -5578.072892
+    - type: BallisticAmmoProvider
+      unspawnedCount: 6
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: InsideEntityStorage
 - proto: N14WeaponShotgunAuto
   entities:
   - uid: 189650
@@ -2182253,6 +2184826,29 @@ entities:
     - type: Transform
       parent: 1
       pos: 274.44296,148.30034
+  - uid: 298757
+    components:
+    - type: Transform
+      parent: 298377
+    - type: Gun
+      nextFire: -3515.808287
+    - type: ContainerContainer
+      containers:
+        gun_magazine: !type:ContainerSlot
+          ent: 298758
+          showEnts: False
+          occludes: True
+        gun_chamber: !type:ContainerSlot
+          ent: null
+          showEnts: False
+          occludes: True
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: InsideEntityStorage
 - proto: N14WeaponShotgunBoomstick
   entities:
   - uid: 189651
@@ -2182603,6 +2185199,43 @@ entities:
       parent: 1
       rot: 1.5707963267948966 rad
       pos: 278.20184,-259.02667
+  - uid: 298754
+    components:
+    - type: Transform
+      parent: 298377
+    - type: Gun
+      nextFire: -5578.072892
+    - type: ContainerContainer
+      containers:
+        gun_magazine: !type:ContainerSlot
+          ent: 298755
+          showEnts: False
+          occludes: True
+        gun_chamber: !type:ContainerSlot
+          ent: 298756
+          showEnts: False
+          occludes: True
+    - type: MeleeWeapon
+      nextAttack: -5578.072892
+    - type: DamageOtherOnHit
+      soundHit: !type:SoundCollectionSpecifier
+        collection: MetalThud
+        params:
+          volume: 0
+          variation: null
+          rolloffFactor: 1
+          referenceDistance: 1
+          playOffsetSeconds: 0
+          pitch: 1
+          maxDistance: 15
+          loop: False
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: InsideEntityStorage
 - proto: N14WeaponSMG10mmChinese
   entities:
   - uid: 83565
@@ -2182809,6 +2185442,43 @@ entities:
     - type: Transform
       parent: 1
       pos: 97.68765,161.67119
+  - uid: 298751
+    components:
+    - type: Transform
+      parent: 298377
+    - type: Gun
+      nextFire: -5578.072892
+    - type: ContainerContainer
+      containers:
+        gun_magazine: !type:ContainerSlot
+          ent: 298753
+          showEnts: False
+          occludes: True
+        gun_chamber: !type:ContainerSlot
+          ent: 298752
+          showEnts: False
+          occludes: True
+    - type: MeleeWeapon
+      nextAttack: -5578.072892
+    - type: DamageOtherOnHit
+      soundHit: !type:SoundCollectionSpecifier
+        collection: MetalThud
+        params:
+          volume: 0
+          variation: null
+          rolloffFactor: 1
+          referenceDistance: 1
+          playOffsetSeconds: 0
+          pitch: 1
+          maxDistance: 15
+          loop: False
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: InsideEntityStorage
 - proto: N14WeaponSMG9mm
   entities:
   - uid: 172874
@@ -2182998,6 +2185668,35 @@ entities:
       parent: 83558
     - type: BallisticAmmoProvider
       unspawnedCount: 12
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: InsideEntityStorage
+  - uid: 298749
+    components:
+    - type: Transform
+      parent: 298377
+    - type: Gun
+      nextFire: -5578.072892
+    - type: BallisticAmmoProvider
+      unspawnedCount: 12
+    - type: MeleeWeapon
+      nextAttack: -5578.072892
+    - type: DamageOtherOnHit
+      soundHit: !type:SoundCollectionSpecifier
+        collection: MetalThud
+        params:
+          volume: 0
+          variation: null
+          rolloffFactor: 1
+          referenceDistance: 1
+          playOffsetSeconds: 0
+          pitch: 1
+          maxDistance: 15
+          loop: False
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
     - type: Physics
       linearDamping: 0
       canCollide: False
@@ -2224472,6 +2227171,46 @@ entities:
     - type: Transform
       parent: 1
       pos: 227.29073,-57.13083
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+  - uid: 298825
+    components:
+    - type: Transform
+      parent: 297438
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+  - uid: 298826
+    components:
+    - type: Transform
+      parent: 297438
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+  - uid: 298827
+    components:
+    - type: Transform
+      parent: 297438
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+  - uid: 298828
+    components:
+    - type: Transform
+      parent: 297438
     - type: EmitSoundOnCollide
       nextSound: -5578.072892
     - type: Physics
@@ -2349409,6 +2352148,96 @@ entities:
       parent: 1
       rot: -1.5707963267948966 rad
       pos: -135.78189,-136.37578
+  - uid: 298689
+    components:
+    - type: Transform
+      parent: 298305
+    - type: MeleeWeapon
+      nextAttack: -3290.7418452
+    - type: DamageOtherOnHit
+      soundHit: !type:SoundPathSpecifier
+        path: /Audio/Weapons/bladeslice.ogg
+        params:
+          volume: 0
+          variation: null
+          rolloffFactor: 1
+          referenceDistance: 1
+          playOffsetSeconds: 0
+          pitch: 1
+          maxDistance: 15
+          loop: False
+    - type: Sharp
+      hadScalpel: True
+    - type: EmbedPassiveDamage
+      nextDamage: -5578.072892
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: BoneSaw
+      speed: 0.2
+  - uid: 298726
+    components:
+    - type: Transform
+      parent: 298307
+    - type: MeleeWeapon
+      nextAttack: -3292.275177
+    - type: DamageOtherOnHit
+      soundHit: !type:SoundPathSpecifier
+        path: /Audio/Weapons/bladeslice.ogg
+        params:
+          volume: 0
+          variation: null
+          rolloffFactor: 1
+          referenceDistance: 1
+          playOffsetSeconds: 0
+          pitch: 1
+          maxDistance: 15
+          loop: False
+    - type: Sharp
+      hadScalpel: True
+    - type: EmbedPassiveDamage
+      nextDamage: -5578.072892
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: BoneSaw
+      speed: 0.2
+  - uid: 298733
+    components:
+    - type: Transform
+      parent: 298315
+    - type: MeleeWeapon
+      nextAttack: -3286.5085161
+    - type: DamageOtherOnHit
+      soundHit: !type:SoundPathSpecifier
+        path: /Audio/Weapons/bladeslice.ogg
+        params:
+          volume: 0
+          variation: null
+          rolloffFactor: 1
+          referenceDistance: 1
+          playOffsetSeconds: 0
+          pitch: 1
+          maxDistance: 15
+          loop: False
+    - type: Sharp
+      hadScalpel: True
+    - type: EmbedPassiveDamage
+      nextDamage: -5578.072892
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: BoneSaw
+      speed: 0.2
 - proto: SyndicateMicrowave
   entities:
   - uid: 121
@@ -2360672,6 +2363501,98 @@ entities:
       linearDamping: 0
       canCollide: False
       angularDamping: 0
+  - uid: 298736
+    components:
+    - type: Transform
+      parent: 298329
+    - type: Gun
+      nextFire: -5578.072892
+    - type: ContainerContainer
+      containers:
+        gun_magazine: !type:ContainerSlot
+          ent: 298737
+          showEnts: False
+          occludes: True
+        gun_chamber: !type:ContainerSlot
+          ent: 298738
+          showEnts: False
+          occludes: True
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: InsideEntityStorage
+  - uid: 298739
+    components:
+    - type: Transform
+      parent: 298329
+    - type: Gun
+      nextFire: -5578.072892
+    - type: ContainerContainer
+      containers:
+        gun_magazine: !type:ContainerSlot
+          ent: 298740
+          showEnts: False
+          occludes: True
+        gun_chamber: !type:ContainerSlot
+          ent: 298741
+          showEnts: False
+          occludes: True
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: InsideEntityStorage
+  - uid: 298742
+    components:
+    - type: Transform
+      parent: 298329
+    - type: Gun
+      nextFire: -5578.072892
+    - type: ContainerContainer
+      containers:
+        gun_magazine: !type:ContainerSlot
+          ent: 298743
+          showEnts: False
+          occludes: True
+        gun_chamber: !type:ContainerSlot
+          ent: 298744
+          showEnts: False
+          occludes: True
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: InsideEntityStorage
+  - uid: 298745
+    components:
+    - type: Transform
+      parent: 298329
+    - type: Gun
+      nextFire: -5578.072892
+    - type: ContainerContainer
+      containers:
+        gun_magazine: !type:ContainerSlot
+          ent: 298746
+          showEnts: False
+          occludes: True
+        gun_chamber: !type:ContainerSlot
+          ent: 298747
+          showEnts: False
+          occludes: True
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: InsideEntityStorage
 - proto: SpawnDungeonLootArmoryClutter
   entities:
   - uid: 298592
@@ -2361041,6 +2363962,66 @@ entities:
       linearDamping: 0
       canCollide: False
       angularDamping: 0
+  - uid: 298738
+    components:
+    - type: Transform
+      parent: 298736
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+  - uid: 298741
+    components:
+    - type: Transform
+      parent: 298739
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+  - uid: 298744
+    components:
+    - type: Transform
+      parent: 298742
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+  - uid: 298747
+    components:
+    - type: Transform
+      parent: 298745
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+  - uid: 298752
+    components:
+    - type: Transform
+      parent: 298751
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+  - uid: 298768
+    components:
+    - type: Transform
+      parent: 298766
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
 - proto: N14BerserkerPowder
   entities:
   - uid: 298639
@@ -2361136,6 +2364117,42 @@ entities:
       canCollide: False
       angularDamping: 0
     - type: InsideEntityStorage
+  - uid: 298700
+    components:
+    - type: Transform
+      parent: 298306
+    - type: BallisticAmmoProvider
+      unspawnedCount: 30
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+  - uid: 298719
+    components:
+    - type: Transform
+      parent: 298318
+    - type: BallisticAmmoProvider
+      unspawnedCount: 30
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+  - uid: 298720
+    components:
+    - type: Transform
+      parent: 298318
+    - type: BallisticAmmoProvider
+      unspawnedCount: 30
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
 - proto: MisfitsNewCanaanitePassportCitizen
   entities:
   - uid: 298660
@@ -2361365,5 +2364382,1125 @@ entities:
       sosAlerts: []
       groups: {}
       contacts: {}
+    - type: InsideEntityStorage
+- proto: MisfitsClothingOuterNewCanaanLeatherVest
+  entities:
+  - uid: 298694
+    components:
+    - type: Transform
+      parent: 298305
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: UseDelay
+      delays:
+        default:
+          length: 1
+        quickInsert:
+          length: 0.5
+        storage: {}
+  - uid: 298725
+    components:
+    - type: Transform
+      parent: 298314
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: UseDelay
+      delays:
+        default:
+          length: 1
+        quickInsert:
+          length: 0.5
+        storage: {}
+- proto: MisfitsClothingNeckNewCanaanShemagh
+  entities:
+  - uid: 298701
+    components:
+    - type: Transform
+      parent: 298306
+    - type: ToggleableClothing
+      clothingUids:
+        96098: mask
+      clothingPrototypes:
+        mask: MisfitsClothingMaskNewCanaanShemagh
+      actionEntity: 96097
+    - type: ContainerContainer
+      containers:
+        toggleable-clothing: !type:Container
+          ents:
+          - 298702
+          showEnts: False
+          occludes: True
+        actions: !type:Container
+          ents:
+          - 298703
+          showEnts: False
+          occludes: True
+        solution@food: !type:ContainerSlot
+          ent: 298704
+          showEnts: False
+          occludes: True
+    - type: SolutionContainerManager
+      solutions: null
+      containers:
+      - food
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: ActionsContainer
+  - uid: 298709
+    components:
+    - type: Transform
+      parent: 298309
+    - type: ToggleableClothing
+      clothingUids:
+        96108: mask
+      clothingPrototypes:
+        mask: MisfitsClothingMaskNewCanaanShemagh
+      actionEntity: 96107
+    - type: ContainerContainer
+      containers:
+        toggleable-clothing: !type:Container
+          ents:
+          - 298710
+          showEnts: False
+          occludes: True
+        actions: !type:Container
+          ents:
+          - 298711
+          showEnts: False
+          occludes: True
+        solution@food: !type:ContainerSlot
+          ent: 298712
+          showEnts: False
+          occludes: True
+    - type: SolutionContainerManager
+      solutions: null
+      containers:
+      - food
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: ActionsContainer
+- proto: MisfitsClothingMaskNewCanaanShemagh
+  entities:
+  - uid: 298702
+    components:
+    - type: Transform
+      parent: 298701
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: AttachedClothing
+      attachedUid: 96095
+    - type: ContainerContainer
+      containers:
+        replaced-clothing: !type:ContainerSlot {}
+  - uid: 298710
+    components:
+    - type: Transform
+      parent: 298709
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: AttachedClothing
+      attachedUid: 96105
+    - type: ContainerContainer
+      containers:
+        replaced-clothing: !type:ContainerSlot {}
+- proto: N14AmmoBox556
+  entities:
+  - uid: 298723
+    components:
+    - type: Transform
+      parent: 298314
+    - type: BallisticAmmoProvider
+      unspawnedCount: 75
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+- proto: N14AmmoBox308
+  entities:
+  - uid: 298724
+    components:
+    - type: Transform
+      parent: 298314
+    - type: BallisticAmmoProvider
+      unspawnedCount: 32
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+  - uid: 298731
+    components:
+    - type: Transform
+      parent: 298317
+    - type: BallisticAmmoProvider
+      unspawnedCount: 32
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+- proto: N14AmmoBox357
+  entities:
+  - uid: 298728
+    components:
+    - type: Transform
+      parent: 298307
+    - type: BallisticAmmoProvider
+      unspawnedCount: 30
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+  - uid: 298730
+    components:
+    - type: Transform
+      parent: 298317
+    - type: BallisticAmmoProvider
+      unspawnedCount: 30
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+- proto: MisfitsClothingOuterNewCanaanPoliceVest
+  entities:
+  - uid: 298729
+    components:
+    - type: Transform
+      parent: 298307
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: UseDelay
+      delays:
+        default:
+          length: 1
+        quickInsert:
+          length: 0.5
+        storage: {}
+- proto: N14WeaponSniperCowboyRepeater
+  entities:
+  - uid: 298748
+    components:
+    - type: Transform
+      parent: 298377
+    - type: Gun
+      nextFire: -3502.7749669
+    - type: BallisticAmmoProvider
+      unspawnedCount: 12
+    - type: MeleeWeapon
+      nextAttack: -3501.8416669
+    - type: DamageOtherOnHit
+      soundHit: !type:SoundCollectionSpecifier
+        collection: MetalThud
+        params:
+          volume: 0
+          variation: null
+          rolloffFactor: 1
+          referenceDistance: 1
+          playOffsetSeconds: 0
+          pitch: 1
+          maxDistance: 15
+          loop: False
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: InsideEntityStorage
+- proto: N14WeaponSniper308LeverRifle
+  entities:
+  - uid: 298750
+    components:
+    - type: Transform
+      parent: 298377
+    - type: Gun
+      nextFire: -5578.072892
+    - type: BallisticAmmoProvider
+      unspawnedCount: 8
+    - type: MeleeWeapon
+      nextAttack: -5578.072892
+    - type: DamageOtherOnHit
+      soundHit: !type:SoundCollectionSpecifier
+        collection: MetalThud
+        params:
+          volume: 0
+          variation: null
+          rolloffFactor: 1
+          referenceDistance: 1
+          playOffsetSeconds: 0
+          pitch: 1
+          maxDistance: 15
+          loop: False
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: InsideEntityStorage
+- proto: MisfitsClothingBeltNewCanaanHolster
+  entities:
+  - uid: 298759
+    components:
+    - type: Transform
+      parent: 298377
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: UseDelay
+      delays:
+        default:
+          length: 1
+        quickInsert:
+          length: 0.5
+        storage: {}
+    - type: InsideEntityStorage
+  - uid: 298760
+    components:
+    - type: Transform
+      parent: 298377
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: UseDelay
+      delays:
+        default:
+          startTime: 245.1330882
+          length: 1
+          endTime: 246.1330882
+        quickInsert:
+          length: 0.5
+        storage:
+          startTime: 251.1330822
+          endTime: 251.1330822
+    - type: Forensics
+      scent: 7255BC34A1
+      residues: []
+      fingerprints:
+      - 6B363063562A0FA89BADBE861C21D42E
+      fibers: []
+      dNAs: []
+    - type: InsideEntityStorage
+- proto: N14WeaponPistolM1911Custom
+  entities:
+  - uid: 298766
+    components:
+    - type: Transform
+      parent: 297440
+    - type: Gun
+      nextFire: -5149.7233201
+    - type: ContainerContainer
+      containers:
+        gun_magazine: !type:ContainerSlot
+          ent: 298767
+          showEnts: False
+          occludes: True
+        gun_chamber: !type:ContainerSlot
+          ent: 298768
+          showEnts: False
+          occludes: True
+    - type: ChamberMagazineAmmoProvider
+      boltClosed: True
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: InsideEntityStorage
+- proto: MisfitsClothingOuterNewCanaanPriestRobes
+  entities:
+  - uid: 298769
+    components:
+    - type: Transform
+      parent: 297440
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: InsideEntityStorage
+- proto: ClothingOuterNunRobe
+  entities:
+  - uid: 298770
+    components:
+    - type: Transform
+      parent: 297440
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: InsideEntityStorage
+- proto: CandlePurple
+  entities:
+  - uid: 298781
+    components:
+    - type: Transform
+      parent: 298777
+    - type: UseDelay
+      delays:
+        default:
+          startTime: 0
+          length: 1
+          endTime: 0
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: Fixtures
+      fixtures:
+        fix1:
+          shape: !type:PolygonShape
+            vertices:
+            - -0.25,-0.25
+            - 0.25,-0.25
+            - 0.25,0.25
+            - -0.25,0.25
+            radius: 0.01
+          restitution: 0.3
+          hard: True
+          friction: 0.2
+          density: 20
+          mask:
+          - Impassable
+          - HighImpassable
+          layer: []
+        flammable:
+          shape: !type:PhysShapeCircle
+            radius: 0.35
+            position: 0,0
+          restitution: 0
+          hard: False
+          friction: 0.4
+          density: 1
+          mask:
+          - TableLayer
+          - HighImpassable
+          - LowImpassable
+          - BulletImpassable
+          - InteractImpassable
+          - Opaque
+          layer: []
+  - uid: 298782
+    components:
+    - type: Transform
+      parent: 298777
+    - type: UseDelay
+      delays:
+        default:
+          startTime: 0
+          length: 1
+          endTime: 0
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: Fixtures
+      fixtures:
+        fix1:
+          shape: !type:PolygonShape
+            vertices:
+            - -0.25,-0.25
+            - 0.25,-0.25
+            - 0.25,0.25
+            - -0.25,0.25
+            radius: 0.01
+          restitution: 0.3
+          hard: True
+          friction: 0.2
+          density: 20
+          mask:
+          - Impassable
+          - HighImpassable
+          layer: []
+        flammable:
+          shape: !type:PhysShapeCircle
+            radius: 0.35
+            position: 0,0
+          restitution: 0
+          hard: False
+          friction: 0.4
+          density: 1
+          mask:
+          - TableLayer
+          - HighImpassable
+          - LowImpassable
+          - BulletImpassable
+          - InteractImpassable
+          - Opaque
+          layer: []
+  - uid: 298783
+    components:
+    - type: Transform
+      parent: 298777
+    - type: UseDelay
+      delays:
+        default:
+          startTime: 0
+          length: 1
+          endTime: 0
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: Fixtures
+      fixtures:
+        fix1:
+          shape: !type:PolygonShape
+            vertices:
+            - -0.25,-0.25
+            - 0.25,-0.25
+            - 0.25,0.25
+            - -0.25,0.25
+            radius: 0.01
+          restitution: 0.3
+          hard: True
+          friction: 0.2
+          density: 20
+          mask:
+          - Impassable
+          - HighImpassable
+          layer: []
+        flammable:
+          shape: !type:PhysShapeCircle
+            radius: 0.35
+            position: 0,0
+          restitution: 0
+          hard: False
+          friction: 0.4
+          density: 1
+          mask:
+          - TableLayer
+          - HighImpassable
+          - LowImpassable
+          - BulletImpassable
+          - InteractImpassable
+          - Opaque
+          layer: []
+  - uid: 298797
+    components:
+    - type: Transform
+      parent: 298793
+    - type: UseDelay
+      delays:
+        default:
+          startTime: 0
+          length: 1
+          endTime: 0
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: Fixtures
+      fixtures:
+        fix1:
+          shape: !type:PolygonShape
+            vertices:
+            - -0.25,-0.25
+            - 0.25,-0.25
+            - 0.25,0.25
+            - -0.25,0.25
+            radius: 0.01
+          restitution: 0.3
+          hard: True
+          friction: 0.2
+          density: 20
+          mask:
+          - Impassable
+          - HighImpassable
+          layer: []
+        flammable:
+          shape: !type:PhysShapeCircle
+            radius: 0.35
+            position: 0,0
+          restitution: 0
+          hard: False
+          friction: 0.4
+          density: 1
+          mask:
+          - TableLayer
+          - HighImpassable
+          - LowImpassable
+          - BulletImpassable
+          - InteractImpassable
+          - Opaque
+          layer: []
+  - uid: 298798
+    components:
+    - type: Transform
+      parent: 298793
+    - type: UseDelay
+      delays:
+        default:
+          startTime: 0
+          length: 1
+          endTime: 0
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: Fixtures
+      fixtures:
+        fix1:
+          shape: !type:PolygonShape
+            vertices:
+            - -0.25,-0.25
+            - 0.25,-0.25
+            - 0.25,0.25
+            - -0.25,0.25
+            radius: 0.01
+          restitution: 0.3
+          hard: True
+          friction: 0.2
+          density: 20
+          mask:
+          - Impassable
+          - HighImpassable
+          layer: []
+        flammable:
+          shape: !type:PhysShapeCircle
+            radius: 0.35
+            position: 0,0
+          restitution: 0
+          hard: False
+          friction: 0.4
+          density: 1
+          mask:
+          - TableLayer
+          - HighImpassable
+          - LowImpassable
+          - BulletImpassable
+          - InteractImpassable
+          - Opaque
+          layer: []
+  - uid: 298799
+    components:
+    - type: Transform
+      parent: 298793
+    - type: UseDelay
+      delays:
+        default:
+          startTime: 0
+          length: 1
+          endTime: 0
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: Fixtures
+      fixtures:
+        fix1:
+          shape: !type:PolygonShape
+            vertices:
+            - -0.25,-0.25
+            - 0.25,-0.25
+            - 0.25,0.25
+            - -0.25,0.25
+            radius: 0.01
+          restitution: 0.3
+          hard: True
+          friction: 0.2
+          density: 20
+          mask:
+          - Impassable
+          - HighImpassable
+          layer: []
+        flammable:
+          shape: !type:PhysShapeCircle
+            radius: 0.35
+            position: 0,0
+          restitution: 0
+          hard: False
+          friction: 0.4
+          density: 1
+          mask:
+          - TableLayer
+          - HighImpassable
+          - LowImpassable
+          - BulletImpassable
+          - InteractImpassable
+          - Opaque
+          layer: []
+- proto: CandleBlue
+  entities:
+  - uid: 298787
+    components:
+    - type: Transform
+      parent: 298777
+    - type: UseDelay
+      delays:
+        default:
+          startTime: 0
+          length: 1
+          endTime: 0
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: Fixtures
+      fixtures:
+        fix1:
+          shape: !type:PolygonShape
+            vertices:
+            - -0.25,-0.25
+            - 0.25,-0.25
+            - 0.25,0.25
+            - -0.25,0.25
+            radius: 0.01
+          restitution: 0.3
+          hard: True
+          friction: 0.2
+          density: 20
+          mask:
+          - Impassable
+          - HighImpassable
+          layer: []
+        flammable:
+          shape: !type:PhysShapeCircle
+            radius: 0.35
+            position: 0,0
+          restitution: 0
+          hard: False
+          friction: 0.4
+          density: 1
+          mask:
+          - TableLayer
+          - HighImpassable
+          - LowImpassable
+          - BulletImpassable
+          - InteractImpassable
+          - Opaque
+          layer: []
+  - uid: 298788
+    components:
+    - type: Transform
+      parent: 298777
+    - type: UseDelay
+      delays:
+        default:
+          startTime: 0
+          length: 1
+          endTime: 0
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: Fixtures
+      fixtures:
+        fix1:
+          shape: !type:PolygonShape
+            vertices:
+            - -0.25,-0.25
+            - 0.25,-0.25
+            - 0.25,0.25
+            - -0.25,0.25
+            radius: 0.01
+          restitution: 0.3
+          hard: True
+          friction: 0.2
+          density: 20
+          mask:
+          - Impassable
+          - HighImpassable
+          layer: []
+        flammable:
+          shape: !type:PhysShapeCircle
+            radius: 0.35
+            position: 0,0
+          restitution: 0
+          hard: False
+          friction: 0.4
+          density: 1
+          mask:
+          - TableLayer
+          - HighImpassable
+          - LowImpassable
+          - BulletImpassable
+          - InteractImpassable
+          - Opaque
+          layer: []
+  - uid: 298789
+    components:
+    - type: Transform
+      parent: 298777
+    - type: UseDelay
+      delays:
+        default:
+          startTime: 0
+          length: 1
+          endTime: 0
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: Fixtures
+      fixtures:
+        fix1:
+          shape: !type:PolygonShape
+            vertices:
+            - -0.25,-0.25
+            - 0.25,-0.25
+            - 0.25,0.25
+            - -0.25,0.25
+            radius: 0.01
+          restitution: 0.3
+          hard: True
+          friction: 0.2
+          density: 20
+          mask:
+          - Impassable
+          - HighImpassable
+          layer: []
+        flammable:
+          shape: !type:PhysShapeCircle
+            radius: 0.35
+            position: 0,0
+          restitution: 0
+          hard: False
+          friction: 0.4
+          density: 1
+          mask:
+          - TableLayer
+          - HighImpassable
+          - LowImpassable
+          - BulletImpassable
+          - InteractImpassable
+          - Opaque
+          layer: []
+  - uid: 298803
+    components:
+    - type: Transform
+      parent: 298793
+    - type: UseDelay
+      delays:
+        default:
+          startTime: 0
+          length: 1
+          endTime: 0
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: Fixtures
+      fixtures:
+        fix1:
+          shape: !type:PolygonShape
+            vertices:
+            - -0.25,-0.25
+            - 0.25,-0.25
+            - 0.25,0.25
+            - -0.25,0.25
+            radius: 0.01
+          restitution: 0.3
+          hard: True
+          friction: 0.2
+          density: 20
+          mask:
+          - Impassable
+          - HighImpassable
+          layer: []
+        flammable:
+          shape: !type:PhysShapeCircle
+            radius: 0.35
+            position: 0,0
+          restitution: 0
+          hard: False
+          friction: 0.4
+          density: 1
+          mask:
+          - TableLayer
+          - HighImpassable
+          - LowImpassable
+          - BulletImpassable
+          - InteractImpassable
+          - Opaque
+          layer: []
+  - uid: 298804
+    components:
+    - type: Transform
+      parent: 298793
+    - type: UseDelay
+      delays:
+        default:
+          startTime: 0
+          length: 1
+          endTime: 0
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: Fixtures
+      fixtures:
+        fix1:
+          shape: !type:PolygonShape
+            vertices:
+            - -0.25,-0.25
+            - 0.25,-0.25
+            - 0.25,0.25
+            - -0.25,0.25
+            radius: 0.01
+          restitution: 0.3
+          hard: True
+          friction: 0.2
+          density: 20
+          mask:
+          - Impassable
+          - HighImpassable
+          layer: []
+        flammable:
+          shape: !type:PhysShapeCircle
+            radius: 0.35
+            position: 0,0
+          restitution: 0
+          hard: False
+          friction: 0.4
+          density: 1
+          mask:
+          - TableLayer
+          - HighImpassable
+          - LowImpassable
+          - BulletImpassable
+          - InteractImpassable
+          - Opaque
+          layer: []
+  - uid: 298805
+    components:
+    - type: Transform
+      parent: 298793
+    - type: UseDelay
+      delays:
+        default:
+          startTime: 0
+          length: 1
+          endTime: 0
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: Fixtures
+      fixtures:
+        fix1:
+          shape: !type:PolygonShape
+            vertices:
+            - -0.25,-0.25
+            - 0.25,-0.25
+            - 0.25,0.25
+            - -0.25,0.25
+            radius: 0.01
+          restitution: 0.3
+          hard: True
+          friction: 0.2
+          density: 20
+          mask:
+          - Impassable
+          - HighImpassable
+          layer: []
+        flammable:
+          shape: !type:PhysShapeCircle
+            radius: 0.35
+            position: 0,0
+          restitution: 0
+          hard: False
+          friction: 0.4
+          density: 1
+          mask:
+          - TableLayer
+          - HighImpassable
+          - LowImpassable
+          - BulletImpassable
+          - InteractImpassable
+          - Opaque
+          layer: []
+- proto: N14ClothingUniformJumpsuitPreWarManager
+  entities:
+  - uid: 298809
+    components:
+    - type: Transform
+      parent: 297976
+    - type: SolutionContainerManager
+      solutions: null
+      containers:
+      - food
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: ContainerContainer
+      containers:
+        solution@food: !type:ContainerSlot
+          ent: 298810
+    - type: InsideEntityStorage
+- proto: N14ClothingUniformJumpsuitDetectiveAlt
+  entities:
+  - uid: 298811
+    components:
+    - type: Transform
+      parent: 297976
+    - type: SolutionContainerManager
+      solutions: null
+      containers:
+      - food
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: ContainerContainer
+      containers:
+        solution@food: !type:ContainerSlot
+          ent: 298812
+    - type: InsideEntityStorage
+- proto: ClothingUniformJumpsuitCowboyGrey
+  entities:
+  - uid: 298817
+    components:
+    - type: Transform
+      parent: 297976
+    - type: SuitSensor
+      station: 360283
+      nextUpdate: 1.2504098
+    - type: DeviceNetwork
+      transmitFrequency: 1262
+      address: 41EB-A01C
+    - type: SolutionContainerManager
+      solutions: null
+      containers:
+      - food
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: ContainerContainer
+      containers:
+        solution@food: !type:ContainerSlot
+          ent: 298818
+    - type: InsideEntityStorage
+- proto: ClothingUniformJumpskirtDetective
+  entities:
+  - uid: 298821
+    components:
+    - type: Transform
+      parent: 297976
+    - type: SuitSensor
+      station: 360283
+      nextUpdate: 1.6504094
+      mode: SensorVitals
+    - type: DeviceNetwork
+      transmitFrequency: 1262
+      address: 347C-DD1C
+    - type: SolutionContainerManager
+      solutions: null
+      containers:
+      - food
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: ContainerContainer
+      containers:
+        solution@food: !type:ContainerSlot
+          ent: 298822
+    - type: InsideEntityStorage
+  - uid: 298823
+    components:
+    - type: Transform
+      parent: 297976
+    - type: SuitSensor
+      station: 360283
+      nextUpdate: 0.8837435
+      mode: SensorCords
+    - type: DeviceNetwork
+      transmitFrequency: 1262
+      address: 0ADA-94E9
+    - type: SolutionContainerManager
+      solutions: null
+      containers:
+      - food
+    - type: EmitSoundOnCollide
+      nextSound: -5578.072892
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: ContainerContainer
+      containers:
+        solution@food: !type:ContainerSlot
+          ent: 298824
     - type: InsideEntityStorage
 ...

@@ -9,7 +9,7 @@
   - NewCanaan # #Misfits NewCanaanFaction
   materials:
     Leather: 100
-    Paper: 30000
+    N14Paper: 30000
     Thread: 100
   items:
     Pen: 1
@@ -23,7 +23,7 @@
   availableFaction: # #Misfits NewCanaanFaction
   - NewCanaan # #Misfits NewCanaanFaction
   materials:
-    Silver: 100
+    N14Silver: 100
 
 - type: latheRecipe
   id: MisfitsBPNewCanaanCrucifixGold
@@ -34,7 +34,7 @@
   availableFaction: # #Misfits NewCanaanFaction
   - NewCanaan # #Misfits NewCanaanFaction
   materials:
-    Gold: 100
+    N14Gold: 100
 
 - type: latheRecipe
   id: MisfitsBPNewCanaanScapular
@@ -167,7 +167,7 @@
   - NewCanaan # #Misfits NewCanaanFaction
   materials:
     Leather: 100
-    Paper: 10000
+    N14Paper: 10000
     Thread: 100
   items:
     ClothingNeckCrucifixGold: 1
@@ -186,7 +186,7 @@
   - NewCanaan # #Misfits NewCanaanFaction
   materials:
     Leather: 100
-    Paper: 10000
+    N14Paper: 10000
     Thread: 100
   items:
     ClothingNeckCrucifixGold: 1
@@ -204,7 +204,7 @@
   - NewCanaan # #Misfits NewCanaanFaction
   materials:
     Leather: 100
-    Paper: 10000
+    N14Paper: 10000
     Thread: 100
   items:
     ClothingNeckCrucifixGold: 1
@@ -222,9 +222,9 @@
   - NewCanaan # #Misfits NewCanaanFaction
   materials:
     Leather: 100
-    Paper: 10000
+    N14Paper: 10000
     Thread: 100
-    Silver: 100
+    N14Silver: 100
   items:
     ClothingNeckCrucifixGold: 1
     N14FloraProduceWildCarrot: 4
