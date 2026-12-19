@@ -36,7 +36,7 @@ lathe-category-blueprint-new-canaan = New Canaanite Gear
 
 lathe-item-ingredients-missing = Missing in the workbench storage: {$items}.
 lathe-recipe-new-canaan-bible-desc = Also needs a pencil in the workbench storage.
-lathe-recipe-new-canaan-book-suffering-desc = Also needs in the workbench storage: gold crucifix, healing powder, 4 smelling salts, berserker powder.
-lathe-recipe-new-canaan-book-purification-desc = Also needs in the workbench storage: gold crucifix, 2 xander root, 4 irradiated fungus.
-lathe-recipe-new-canaan-book-solomon-desc = Also needs in the workbench storage: gold crucifix, 4 pinyon nuts, 2 mutfruit.
-lathe-recipe-new-canaan-book-watchman-desc = Also needs in the workbench storage: gold crucifix, 4 wild carrots.
+lathe-recipe-new-canaan-book-suffering-desc = Everyone within 4 tiles of the priest can take 15% more damage before going down. Also needs in the workbench storage: gold crucifix, healing powder, 4 smelling salts, berserker powder.
+lathe-recipe-new-canaan-book-purification-desc = Heals radiation and poison on one person next to the priest over 20 seconds. Also needs in the workbench storage: gold crucifix, 2 xander root, 4 irradiated fungus.
+lathe-recipe-new-canaan-book-solomon-desc = Gives one person next to the priest +2 Intelligence. Also needs in the workbench storage: gold crucifix, 4 pinyon nuts, 2 mutfruit.
+lathe-recipe-new-canaan-book-watchman-desc = Gives one person next to the priest +2 Perception. Also needs in the workbench storage: gold crucifix, 4 wild carrots.

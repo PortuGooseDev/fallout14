@@ -230,25 +230,13 @@
     N14FloraProduceWildCarrot: 4
 
 - type: latheRecipe
-  id: MisfitsBPNewCanaanShemaghMask
-  result: MisfitsClothingMaskNewCanaanShemagh
-  category: MisfitsBlueprintNewCanaan
-  completetime: 5
-  requiresBlueprint: true
-  availableFaction:
-  - Townsfolk
-  materials:
-    Cloth: 200
-    N14Silver: 100
-
-- type: latheRecipe
   id: MisfitsBPNewCanaanHolster
   result: MisfitsClothingBeltNewCanaanHolster
   category: MisfitsBlueprintNewCanaan
   completetime: 6
   requiresBlueprint: true
-  availableFaction:
-  - Townsfolk
+  availableFaction: # #Misfits NewCanaanFaction
+  - NewCanaan # #Misfits NewCanaanFaction
   materials:
     Leather: 3000
     Thread: 800
