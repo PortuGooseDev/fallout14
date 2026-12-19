@@ -238,5 +238,5 @@
   availableFaction: # #Misfits NewCanaanFaction
   - NewCanaan # #Misfits NewCanaanFaction
   materials:
-    Leather: 3000
-    Thread: 800
+    Leather: 500
+    Cloth: 500
