@@ -118,6 +118,7 @@
     - Bible
     - N14WeaponPistolM1911
     - N14HealingPowder
+    - N14BoxPlasticFilledWastelander
 
 - type: startingGear
   id: NewCanaaniteCitizenGear
@@ -133,6 +134,7 @@
     back:
     - N14WeaponPistolM1911
     - N14HealingPowder
+    - N14BoxPlasticFilledWastelander
 
 - type: startingGear
   id: NewCanaaniteConvertGear
@@ -146,6 +148,7 @@
   storage:
     back:
     - N14HealingPowder
+    - N14BoxPlasticFilledWastelander
 
 - type: playTimeTracker
   id: NewCanaanitePriest
